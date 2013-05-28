@@ -108,4 +108,4 @@ And here's the final ui, showing a suitable salutation :
 
 image::images/tutorials/helloWorldCodingExample/helloWorld3.png[align="center"]
 
-Next we'll take a look at (creating an application based on our script)[Application coding example], where Gaffer will help us to define command line arguments and perform our parsing and input validation for us. 
+Next we'll take a look at [creating an application based on our script](Application coding example), where Gaffer will help us to define command line arguments and perform our parsing and input validation for us. 
