@@ -114,7 +114,7 @@ gaffer helloWorld -greeting "Wotcha" -greetee "Billy"
 
 Or print command line help, automatically generated from the parameters :
 
-```
+```none
 gaffer -help helloWorld
 
 Name : helloWorld
