@@ -103,14 +103,14 @@ We can now run our application as follows :
 ```
 gaffer helloWorld
 ```
-image::images/tutorials/applicationCodingExample/helloWorld2.png[align="center"]
+![helloWorld2.png](images/applicationCodingExample/helloWorld2.png)
 
 Or provide some command line arguments :
 
 ```
 gaffer helloWorld -greeting "Wotcha" -greetee "Billy"
 ```
-image::images/tutorials/applicationCodingExample/helloWorld4.png[align="center"]
+![helloWorld4.png](images/applicationCodingExample/helloWorld4.png)
 
 Or print command line help, automatically generated from the parameters :
 
