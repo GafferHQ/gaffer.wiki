@@ -1,31 +1,31 @@
 ## Introduction
 
-xref:helloWorldCodingExample[Previously] we created a simple hello world script using the GafferUI module. In this example we'll see how to turn that into a command line application using a few niceties that Gaffer provides.
+[helloWorldCodingExample](Previously) we created a simple hello world script using the GafferUI module. In this example we'll see how to turn that into a command line application using a few niceties that Gaffer provides.
 
 You may recall from the hello world example that we ran our script as follows :
 
--------------------------------
+```
 gaffer python helloWorld.py
--------------------------------
+```
 
 The main "gaffer" command in this case is just a small script which launches applications - in this case the application was called "python" and it took the arguments "helloWorld.py". The gaffer command can run many such applications, and you can create custom applications of your own. Taking a look inside the gaffer package, you'll see all the standard applications layed out like so :
 
-------------------------------------------------------------------------------
+```
 apps/gui
 apps/gui/gui-1.py
 apps/op
 apps/op/op-1.py
 apps/python/python-1.py
-------------------------------------------------------------------------------
+```
 
 We can create a new application by creating a similar structure, and adding the top level "apps" directory we created to the GAFFER_APP_PATHS environment variable before running gaffer.
 
 So without further ado, we can create the following structure and then edit "helloWorld-1.py" :
 
-------------------------------------------------------------------------------
+```
 apps/helloWorld
 apps/helloWorld-1.py
-------------------------------------------------------------------------------
+```
 
 ## Writing our application
 In helloWorld-1.py, we start by defining a class called helloWorld (the name must match the name in the filename), and deriving it from Gaffer.Application :
@@ -100,16 +100,16 @@ def _run( self, args ) :
 ## Running our application
 We can now run our application as follows :
 
-------------------------------------------------------------------
+```
 gaffer helloWorld
-------------------------------------------------------------------
+```
 image::images/tutorials/applicationCodingExample/helloWorld2.png[align="center"]
 
 Or provide some command line arguments :
 
-------------------------------------------------------------------
+```
 gaffer helloWorld -greeting "Wotcha" -greetee "Billy"
-------------------------------------------------------------------
+```
 image::images/tutorials/applicationCodingExample/helloWorld4.png[align="center"]
 
 Or print command line help, automatically generated from the parameters :
