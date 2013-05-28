@@ -1,6 +1,6 @@
 ## Introduction
 
-[helloWorldCodingExample](Previously) we created a simple hello world script using the GafferUI module. In this example we'll see how to turn that into a command line application using a few niceties that Gaffer provides.
+[Previously](HelloWorld coding example) we created a simple hello world script using the GafferUI module. In this example we'll see how to turn that into a command line application using a few niceties that Gaffer provides.
 
 You may recall from the hello world example that we ran our script as follows :
 
