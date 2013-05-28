@@ -1,12 +1,9 @@
-## Profiling With Google Perf Tools
-
-
-### Introduction
+## Introduction
 When developing stuff it's often beneficial to easily profile your running code to find performance bottlenecks before optimising the code.
 
 The [Google Performance Tools](http://code.google.com/p/gperftools) provide a library called libprofiler which generates profiles rather easily. This page describes a simple configuration file to enable the use of the google profiler from menu items within gaffer.
 
-### Details
+## Details
 Simply place the following in a file called `~/gaffer/startup/gui/profiler.py` :
 
 ```python
