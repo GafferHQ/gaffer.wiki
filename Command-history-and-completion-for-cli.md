@@ -37,5 +37,5 @@ class __IndentingCompleter( rlcompleter.Completer ) :
                         return rlcompleter.Completer.complete( self, text, state )
 
 readline.set_completer( __IndentingCompleter().complete )
-
+```
 
