@@ -10,7 +10,7 @@ gaffer python helloWorld.py
 
 The main "gaffer" command in this case is just a small script which launches applications - in this case the application was called "python" and it took the arguments "helloWorld.py". The gaffer command can run many such applications, and you can create custom applications of your own. Taking a look inside the gaffer package, you'll see all the standard applications layed out like so :
 
-```
+```none
 apps/gui
 apps/gui/gui-1.py
 apps/op
@@ -22,7 +22,7 @@ We can create a new application by creating a similar structure, and adding the 
 
 So without further ado, we can create the following structure and then edit "helloWorld-1.py" :
 
-```
+```none
 apps/helloWorld
 apps/helloWorld-1.py
 ```
