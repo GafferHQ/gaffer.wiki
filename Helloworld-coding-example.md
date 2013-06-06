@@ -7,7 +7,7 @@ import GafferUI
 
 window = GafferUI.Window()
 text = GafferUI.TextWidget( "Hello World!" )
-window.setWidget( text )
+window.setChild( text )
 window.setVisible( True )
 
 GafferUI.EventLoop.mainEventLoop().start()
