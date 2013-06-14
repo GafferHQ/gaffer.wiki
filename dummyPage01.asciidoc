@@ -1,3 +1,0 @@
-== This is a test title
-=== This is a test subtitle
-This is some text
