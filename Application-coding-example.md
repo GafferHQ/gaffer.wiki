@@ -15,6 +15,7 @@ apps/gui
 apps/gui/gui-1.py
 apps/op
 apps/op/op-1.py
+apps/python
 apps/python/python-1.py
 ```
 
