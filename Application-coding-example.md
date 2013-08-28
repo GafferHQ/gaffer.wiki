@@ -25,7 +25,7 @@ So without further ado, we can create the following structure and then edit "hel
 
 ```none
 apps/helloWorld
-apps/helloWorld-1.py
+apps/helloWorld/helloWorld-1.py
 ```
 
 ## Writing our application
