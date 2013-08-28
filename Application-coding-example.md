@@ -8,7 +8,7 @@ You may recall from the hello world example that we ran our script as follows :
 gaffer python helloWorld.py
 ```
 
-The main "gaffer" command in this case is just a small script which launches applications - in this case the application was called "python" and it took the arguments "helloWorld.py". The gaffer command can run many such applications, and you can create custom applications of your own. Taking a look inside the gaffer package, you'll see all the standard applications layed out like so :
+The main "gaffer" command in this case is just a small script which launches applications - in this case the application was called "python" and it took the arguments "helloWorld.py". The gaffer command can run many such applications, and you can create custom applications of your own. Taking a look inside the gaffer package, you'll see all the standard applications laid out like so :
 
 ```none
 apps/gui
