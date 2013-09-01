@@ -98,6 +98,12 @@ def _run( self, args ) :
     return 0
 ```
 
+TODO: Explain why it is important to register the class as runtime typed
+
+```python
+IECore.registerRunTimeTyped( helloWorld )
+```
+
 ## Running our application
 We can now run our application as follows :
 
