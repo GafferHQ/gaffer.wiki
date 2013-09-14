@@ -1,0 +1,1 @@
+[documents/0.79.0/GafferUserGuide.pdf](documents/0.79.0/GafferUserGuide.pdf)
