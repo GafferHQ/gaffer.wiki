@@ -1,7 +1,5 @@
 Welcome to the Gaffer wiki. On this site you will find information for those interested in contributing to the Gaffer project or in developing apps with the Gaffer framework.
 
-Additionally, a number of presentations and demos related to the project are made available for downloading.
-
 ***
 
 * [HelloWorld coding example](wiki/HelloWorld-coding-example)
