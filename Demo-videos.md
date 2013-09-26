@@ -1,1 +1,2 @@
-[videos/demos/gafferDemo_shaderPalette_002.ogv](videos/demos/gafferDemo_shaderPalette_002.ogv)
+Demos are now available from the Gaffer homepage:
+http://imageengine.github.io/gaffer/demos.html
