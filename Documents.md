@@ -1,2 +1,3 @@
-* [GafferUserGuide.pdf](documents/0.79.0/GafferUserGuide.pdf)
-* [GafferLicenses.pdf](documents/0.79.0/GafferLicenses.pdf)
+* [GafferUserGuide.pdf](http://imageengine.github.io/gaffer/resources/documents/latest/GafferUserGuide.pdf)
+* [GafferNodeReference.pdf](http://imageengine.github.io/gaffer/resources/documents/latest/GafferNodeReference.pdf)
+* [GafferLicenses.pdf](http://imageengine.github.io/gaffer/resources/documents/latest/GafferLicenses.pdf)
