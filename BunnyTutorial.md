@@ -44,23 +44,51 @@ On the 3d viewer, click the panel icon in the top right, choose 'split right', c
 Finally save your scene as 'bunnydemo.gfr' (remember to type the name at the bottom of the file dialog!), select the rendermanRender node, hit execute. After a short pause you should see a grayscale render appear in the 2d viewer. Hooray!
 
 # assign a shader, a light
-* plastic shader
-* direct light
+We'll assign a basic shader to the entire shot, and a single light. The default gaffer install assumes you have 3delight installed, so lets use some of their example shaders and lights to help setup this scene.
+
+Tab in a plastic shader node, and a shaderAssignment node. Insert the shader assignment node immediately after the sceneReader so that it assigns it to everything, and drag a connection from the plastic shader to the assignment node.
+
+For the light, tab in a physicalsun node, which will adjust its intensity and colour based on its rotation. Once created, connect it to the group node, and set its rotation to 45, -90, 0. Render, you should get a high contrast shadowy image.
 
 # reorganise the graph using groups, node names vs scene names
-* geo group
-* light group
+While we could keep adding more and more inputs to our single group node, that would get unwieldy quickly. Lets impose some order here, and have 3 groups; one for geo, one for the lightrig, and one for the scene.
 
-# nodes to control quality
-* pixesamples override
-* shadingrate override
+Select the light, and tab in a group node, it will automatically insert itself. In the node editor pane, set the name to 'light_GRP'. If you look in the scene hierarchy panel (its still pinned to the group node right?), you can see that the light has been moved into a group called light_GRP. Note that the name in the nodes pane is 'group1'. You can rename this to 'Group_lights' if you like (use the field at the top of the node editor), but note that node names can (and often will) be different from the scene hierarchy names.
+
+Similarly for neatness, select the main group node, and set its name parameter to 'scene', and name the node itself 'Group_scene'. If you look in the scene hierarchy panel, it will have collapsed itself up again. Expand it out to see that the top group is called 'scene', then beneath it is 'camera', 'chars_GRP', 'light_GRP', 'set_GRP'. 
+
+Look at the StandardOptions node, and the camera parameter. Note that its still '/group/camera' which is incorrect. Set its value to be '/scene/camera'.
+
+# Nodes to toggle geo display
+When doing lighting development, its important to get fast feedback. We can achieve that by reducing the amount of geo we're rendering during testing, and reduce the quality of the render. Lets look at how to do both these things.
+
+First, lets setup a node that will hide everything except the bunny. After the ShaderAssignment node, append a 'isolate' node. Go to its Filter tab, hit the 'Add...' button, select 'Pathfilter', which will create and attach a Pathfilter node. The pathfilter takes a path to an object or group, and the Isolate node will remove anything that doesn't match that path. We can setup the pathfilter in 2 ways:
+
+1. Select the pathfilter, go to the Filter tab, click the plus, and type in 'chars*' for the path. If you unpin the scene hierarchy panel, and select the Isolate node, you can see that it only includes the chars_GRP. Expand it out, and you'll find the geo inside. Select the ShaderAssignment node, see that the Scene Hierarchy includes set_GRP again. Similar to viewing different parts of a nuke comp, when panels are unpinned, they show you the state of the graph at that current selection.
+
+2. Select the 'chars*' path, click the - key to delete it. This time, expand the scene hierarchy until you see the rabbit geo, then lmb drag it directly from the scene hiearchy panel to the + button on the node editor. It will automatically add the path for you.
+
+With the filter in place, mmb drag the Group_scene node into the viewer, and to the Scene Heirarchy panel, expand it out to see everything. You should now only see the camera, light, bunny. Select the Isolate node, hit 'd' to disable it, you'll see the rest of the set appears (at least in bounding box form). Try a test render with the Isolate node enabled and disabled, you'll see that you've now setup a simple toggle to hide geo we don't need while testing.
+
+# Nodes to toggle quality
+Similarly, lets setup some nodes we can toggle to control shading rate and pixel samples.
+
+Select the Group_scene node, append a RendermanAttributes node. Open the Shading section, click the toggle to enable 'Shading Rate', set it to 8. Append a RenderManOptions node, open the Quality section, enable 'Pixel Samples', set it to 1 1. Do a test render, you'll see you now have faster feedback, at the expense of quality. Drag a box around those 2 node, hit d, render again, see quality is back to normal.
+
+# Tearing off often used panels
+You might find hunting for the RenderManRender node annoying each time you want to render. Select the RendermanRender node, hold down shift and double click the node again. This will pop out a floating panel. Resize it so its small enough to just see the execute button, and put the window somewhere easy to reach whenever you want to start a test render.
 
 # better shaders, better lights
-* architectural shader
-* physical sun
-* envlight2
-* * apply exr, adjust samples
-* light hsv controls
+
+Lets swap to a nicer overall shader. Tab in a architectural shader, put it near the plastic shader in the graph. Drag the top of the noodle just after the plastic shader, and drag it to the architectural shader. As you'd expect, its swapped the shader out.
+
+Its default state is a little shiny, lets knock it down a bit. Set reflectivity to 0, make the i_diffuse_color a light green (just so we can see its effect), hit render. 
+
+The physicalsun is a little harsh, lets add an environment light to soften things off a bit. Create an envlight2, position it near the physicalsun node, and connect it to the Group_lights node. If you drag the Group_scene node to the Scene Hierarchy pane and expand out light_GRP, you'll see the 2 lights are named 'light' and 'light1', which isn't very nice. Make the scene name of the physicalsun 'key', and the envlight2 'env'.
+
+Envlight2 requires a latlong image map to do anything useful, so find one and put the full path into the envmap parameter. (TODO: create a small 3delight friendly latlong exr/tif, have it ready for download). If you disable the physcalsun and hit render, you should see a rather bland ambient light effect. To make this look a little better, we'll make the light calculate ambient occlusion. Sett the Kocc parameter to 1, samples down to 8 for speed, render again. Bit better.
+
+Turn the sun back on, and use the Kenv parameter on the env light to adjust its intensity until it looks nice (I've set mine to 0.4). Disable the isolate node to turn the set back on, hit render to see how its all looking so far.
 
 # specific shaders
 * tree, bunny, ground
