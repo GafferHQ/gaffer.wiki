@@ -8,7 +8,7 @@ http://imageengine.github.io/gaffer/resources/caches/bigBuckBunny_001.scc.gz
 
 Unzip it, start gaffer, create a scenereader node. Point it at the .scc file you just unpacked, mmb drag the scenereader node into the viewer, hit 'f' in the viewer to frame the scene.
 
-To start with you'll see a few bounding boxes. This is by design, Gaffer will only load geo when you want it to. 
+To start with you'll see a few bounding boxes. This is by design, Gaffer will only load geo when you ask it to. 
 
 # Expanding and collapsing geo
 
