@@ -101,6 +101,7 @@ Turn the sun back on, and use the Kenv parameter on the env light to adjust its 
 * cast shadow
 
 # todo
+* upload images, gfr scenes to gitub, link to wiki
 * aovs? ben has example setup script
 * bucket size?
 * render geo as subdiv?
