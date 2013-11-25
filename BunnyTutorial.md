@@ -102,15 +102,15 @@ Turn the sun back on, and use the Kenv parameter on the env light to adjust its 
 
 # todo
 * upload images, gfr scenes to gitub, link to wiki
-* add indirect
+* add indirect light, tune (current example a bit naff)
 * aovs? ben has example setup script
 * bucket size?
 * render geo as subdiv?
 * rgb mattes?
-* stopping 3delight mid render?
+* stopping 3delight mid preview-render?
 * queueing a bunch of renders locally?
 * sending stuff to a farm manager?  try with something free like deadline
-* keeping a history of renders for comparison?
+* keeping a history of renders for comparison? (eg, the way it/mplay store all previous preview renders)
 * make nicer (read: correct) interfaces for the 3delight shaders?
 * better gizmo for lights to read orientation (even as simple as parenting a cone shape or similar to indicate this, then mark it unrenderable)?
 * a switch node?
