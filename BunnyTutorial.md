@@ -1,6 +1,6 @@
 Wip tutorial...
 
-![bunny tutorial screenshot](![bunnytest.jpg](images/bunnyTutorial/bunnytest.jpg))
+![bunnytest.jpg](images/bunnyTutorial/bunnytest.jpg)
 
 # Add a scenereader
 
