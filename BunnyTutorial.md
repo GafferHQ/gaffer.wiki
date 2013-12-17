@@ -1,5 +1,7 @@
 Wip tutorial...
 
+![bunny tutorial screenshot](![bunnytest.jpg](images/bunnyTutorial/bunnytest.jpg))
+
 # Add a scenereader
 
 First download the big buck bunny scene from this location:
