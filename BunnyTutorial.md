@@ -88,7 +88,7 @@ Its default state is a little shiny, lets knock it down a bit. Set reflectivity 
 
 The physicalsun is a little harsh, lets add an environment light to soften things off a bit. Create an envlight2, position it near the physicalsun node, and connect it to the Group_lights node. If you drag the Group_scene node to the Scene Hierarchy pane and expand out light_GRP, you'll see the 2 lights are named 'light' and 'light1', which isn't very nice. Make the scene name of the physicalsun 'key', and the envlight2 'env'.
 
-Envlight2 requires a latlong image map to do anything useful, so find one and put the full path into the envmap parameter. (TODO: create a small 3delight friendly latlong exr/tif, have it ready for download). If you disable the physcalsun and hit render, you should see a rather bland ambient light effect. To make this look a little better, we'll make the light calculate ambient occlusion. Sett the Kocc parameter to 1, samples down to 8 for speed, render again. Bit better.
+Envlight2 requires a latlong hdri to work, so download this example skydome ( https://raw.github.com/wiki/ImageEngine/gaffer/images/bunnyTutorial/skydome.exr ), and paste the full local path into the envmap parameter. If you disable the physcalsun and hit render, you should see a rather bland ambient light effect. To make this look a little better, we'll make the light calculate ambient occlusion. Sett the Kocc parameter to 1, samples down to 8 for speed, render again. Bit better.
 
 Turn the sun back on, and use the Kenv parameter on the env light to adjust its intensity until it looks nice (I've set mine to 0.4). Disable the isolate node to turn the set back on, hit render to see how its all looking so far.
 
@@ -103,7 +103,6 @@ Turn the sun back on, and use the Kenv parameter on the env light to adjust its 
 * cast shadow
 
 # todo
-* upload images, gfr scenes to gitub, link to wiki
 * add indirect light, tune (current example a bit naff)
 * aovs? ben has example setup script
 * bucket size?
@@ -115,7 +114,9 @@ Turn the sun back on, and use the Kenv parameter on the env light to adjust its 
 * keeping a history of renders for comparison? (eg, the way it/mplay store all previous preview renders)
 * make nicer (read: correct) interfaces for the 3delight shaders?
 * better gizmo for lights to read orientation (even as simple as parenting a cone shape or similar to indicate this, then mark it unrenderable)?
-* a switch node?
 * construct a basic bash comp out of gaffer image nodes
 * get a better handle on wildcards; how to make them work beyond '/' delimiters
 
+# done
+* upload images, gfr scenes to gitub, link to wiki
+* a switch node?  (in v0.87)
