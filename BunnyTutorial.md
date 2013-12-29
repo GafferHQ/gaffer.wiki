@@ -12,6 +12,8 @@ Unzip it, start gaffer, create a scenereader node. Point it at the .scc file you
 
 To start with you'll see a few bounding boxes. This is by design, Gaffer will only load geo when you ask it to. 
 
+image01 here
+
 # Expanding and collapsing geo
 
 Click in the scene hierarchy panel, note that it has 2 entries:
@@ -19,15 +21,22 @@ Click in the scene hierarchy panel, note that it has 2 entries:
 * set_GRP
 * chars_GRP
 
-Both have triangles next to them, implying there's more goodies inside. Click on chars_GRP, and press right-arrow on your keyboard. This will expand it out, revealing a rabbit_GRP within. Use your arrow keys to navigate down rabbit_GRP, right-arrow to expand, until you get to the rabbit node. Move your cursor over to the 3d viewer, hit 'f', You should now see a bunny in all its meshy glory. Scrub the timeline to see him go about his morning routine.
+Both have triangles next to them, implying there's more goodies inside. Click on chars_GRP, and press right-arrow on your keyboard. This will expand it out, revealing a rabbit_GRP within. Use your arrow keys to navigate down rabbit_GRP, right-arrow to expand, until you get to the rabbit node. Move your cursor over to the 3d viewer, hit 'f', You should now see a bunny in all its meshy glory. Scrub the timeline to see him go about his morning routine. Gaffer uses the maya keyboard shortcuts to manipulate the camera, so hold down alt and left-mouse-button drag to rotate the camera, alt+middle mouse to pan, and alt+right to zoom.
+
+image02 here
 
 Focus back on the scene hierarchy panel, and use the arrow keys to move back up to the chars_GRP and left-arrow to collapse it. The bunny will return to a bounding box. Right-arrow again, there's the bunny. Have a quick spin of collapsing and expanding the hierarchy, you'll find more layers of geo under the set_GRP.
 
-As well as focusing on selected geo in the scene hierarchy panel, you can select meshes or bounding boxes in the 3d viewer and hit 'f'.
+To focus the camera on geo, you can select in the scene hierarchy panel as we've just done, or click meshes/bounding boxes in the 3d viewer and hit 'f'.
+
+To expand EVERYTHING in one hit, you can select a bbox in the 3d viewer and hit down-arrow. If the bbox represents a large hierarchy, you might have to wait a bit while gaffer expands it.
+
+(anim gif here?)
 
 # Create a camera, render setup, 2d viewer
 
-To get the 3delight stuff underway, lets add a few nodes. Add a camera node, shift select the scenereader, and add a group node. Mmb drag the group node into the viewer, and expand the scene hierarchy so that you can see the camera and the bunny. 
+To get the 3delight stuff underway, lets add a few nodes. Add a camera node, then shift select the camera node and scenereader node, and add a group node. Mmb drag the group node into the 3d viewer, and expand the scene hierarchy so that you can see the camera and the bunny. 
+
 
 Select the camera, and adjust its transform properties so that it frames the bunny. Here's some values to get you started:
 
@@ -35,15 +44,24 @@ Select the camera, and adjust its transform properties so that it frames the bun
 * rotate:    0  7  0
 * scale:   1    1  1
 
-With the group node selected, append a standardOptions node, a displays node, and a rendermanRender node, and next to the rendermanRender node add a display node. This will function as the 2d image viewer to see the render.
+img03
 
-Select the standardOptions node, expand the camera section, click the folder icon to set the path to your camera. In its default state you double click to browse the hierarchy. If you're lazy like me click the top left button which will let you toggle to a tree view, which you can browse with single clicks or your arrow keys. when you have the path '/group/camera', click ok.
+With the group node selected, append a **standardOptions** node, a **displays** node, and a **rendermanRender** node, and next to the rendermanRender node add a **display** node. This will function as the 2d image viewer to see the render (note the difference between display and display_s_!)
 
-On the displays node, hit the + icon, and set it to interactive->beauty.
+(render nodes image)
+
+Select the standardOptions node, expand the camera section, click the small toggle to enable the camera attribute, then click the folder icon to set the path to your camera in your scene. This brings up a scene selection dialog, in its default state you double click to browse the hierarchy. If you're lazy like me click the top left button which will let you toggle to a tree view, which you can browse with single clicks or your arrow keys. When you have the path '/group/camera', click OK.
+
+On the displays node, hit the + icon, and use the context menu to set it to interactive->beauty.
+
 
 On the 3d viewer, click the panel icon in the top right, choose 'split right', click the panel icon of the new split region and choose 'viewer', and mmb drag the display node into it. Nearly done!
 
-Finally save your scene as 'bunnydemo.gfr' (remember to type the name at the bottom of the file dialog!), select the rendermanRender node, hit execute. After a short pause you should see a grayscale render appear in the 2d viewer. Hooray!
+(panel icon here)
+
+Finally save your scene as 'bunnydemo.gfr' (remember to type the name at the **bottom** of the file dialog!), select the rendermanRender node, hit Execute. After a short pause you should see a grayscale render appear in the 2d viewer. Hooray!
+
+(05screenshot)
 
 # assign a shader, a light
 We'll assign a basic shader to the entire shot, and a single light. The default gaffer install assumes you have 3delight installed, so lets use some of their example shaders and lights to help setup this scene.
