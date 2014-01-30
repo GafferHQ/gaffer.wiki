@@ -10,4 +10,4 @@ Welcome to the Gaffer wiki. On this site you will find information for those int
 ***
 
 * [Demos](wiki/Demo-videos)
-* [Documents](wiki/Documents)
+* [Documentaion and tutorials](wiki/Documents-and-tutorials)
