@@ -16,4 +16,4 @@ Welcome to the Gaffer wiki. On this site you will find information for those int
 ***
 ### User notes
 * [Demos](wiki/Demo-videos)
-* [Documentaion and tutorials](wiki/Documentation-and-tutorials)
+* [Documentation and tutorials](wiki/Documentation-and-tutorials)
