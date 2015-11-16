@@ -5,3 +5,4 @@
 
 ### Wiki Tutorials
 * [BunnyTutorial](BunnyTutorial)
+* [Sample appleseed rendering project](https://drewp.quickwitretort.com/2015/11/15/) (gaffer 0.17.0.0)
