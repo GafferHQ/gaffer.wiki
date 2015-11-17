@@ -13,7 +13,7 @@ This is my example setup to build or develop code specifically for the Gaffer pr
 
 * Download the latest version of 3Delight Studio Pro from [www.3delight.com](http://www.3delight.com).
   * 3Delight offers one free license per customer.
-* Download the latest version of Arnold SDK from [www.solidangle.com](www.solidangle.com).
+* Download the latest version of Arnold SDK from [www.solidangle.com](http://www.solidangle.com).
   * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
 * Details on how to install these and adjust your shell environment script will be described here at a later time.
 
