@@ -1,18 +1,18 @@
-## Assumptions
+### Assumptions
 
 This is my example setup to build or develop code specifically for the Gaffer project on CentOS Linux 7. It doesn't cover modifying other dependent projects like Cortex. I will assume that you already have a GitHub account. It's pretty painless to sign up for GitHub. I also use eclipse (mars-1) for development.
 
-## Update Git and Scons Versions
+### Update Git and Scons Versions
 
 * Download the latest versions of Git and Scons.
 * Build and install Git.
 * Scons will be built later down below.
 * Details on how to build Git and how to adjust your shell environment script will be described here at a later time.
 
-## Getting 3rd Party Renderers
+### Getting 3rd Party Renderers
 
 * Download the latest version of 3Delight Studio Pro from [www.3delight.com](www.3delight.com).
-* * 3Delight offers one free license per customer.
+  * 3Delight offers one free license per customer.
 * Download the latest version of Arnold SDK from [www.solidangle.com](www.solidangle.com).
 * * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
 * Details on how to install these and adjust your shell environment script will be described here at a later time.
