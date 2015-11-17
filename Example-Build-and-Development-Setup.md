@@ -28,7 +28,7 @@ This is my example setup to build or develop code specifically for the Gaffer pr
   * Now when you navigate to your GitHub profile page, you will see the gaffer project listed under your "Popular Repositories".
 
 * Locally clone your fork of gaffer to your machine.
-  * In your browser navigate to your gaffer fork, _GitHub_username_/gaffer, and copy the clone URL. It will look something like this: ''https://github.com/_GitHub_username_/gaffer.git''
+  * In your browser navigate to your gaffer fork, \_GitHub_username\_/gaffer, and copy the clone URL. It will look something like this: https://github.com/_GitHub_username_/gaffer.git
   * In your shell navigate to a directory where you'd like to clone the repo.
   * Type: git clone https://github.com/_GitHub_username_/gaffer.git
 
