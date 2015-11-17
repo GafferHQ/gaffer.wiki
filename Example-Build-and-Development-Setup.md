@@ -28,8 +28,8 @@ This is my example setup to build or develop code specifically for the Gaffer pr
   * Now when you navigate to your GitHub profile page, you will see the gaffer project listed under your "Popular Repositories".
 
 * Locally clone your fork of gaffer to your machine.
-  * In your browser navigate to your gaffer fork, \<GitHub_username\>/gaffer, and copy the clone URL. It will look something like this: https://github.com/<GitHub_username>/gaffer.git
+  * In your browser navigate to your gaffer fork, \<GitHub_username\>/gaffer, and copy the clone URL. It will look something like this: https://github.com/\<GitHub_username\>/gaffer.git
   * In your shell navigate to a directory where you'd like to clone the repo.
-  * Type: git clone https://github.com/<GitHub_username>/gaffer.git
+  * Type: git clone https://github.com/\<GitHub_username\>/gaffer.git
 
 * At this point we have all the source code needed to build gaffer. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that locally. However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly, without forking it.
