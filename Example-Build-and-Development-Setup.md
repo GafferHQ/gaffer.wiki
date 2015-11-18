@@ -1,10 +1,54 @@
 ### Assumptions
 
-This is my example setup to build or develop code specifically for the Gaffer project on CentOS Linux 7. It doesn't cover modifying other dependent projects like Cortex. I will assume that you already have a GitHub account. It's pretty painless to sign up for GitHub. I also use eclipse (mars-1) for development.
+This is my example setup to build or develop code specifically for the Gaffer project on CentOS Linux 7. It doesn't cover modifying other dependent projects like Cortex. I will assume that you already have a GitHub account. It's pretty painless to sign up for GitHub.
+
+* I will assume that your Linux username is **linux_username**, and your GitHub username is **github_username**.
+* Create the following directories.
+  * **/home/\_linux_username\_/dev** 
+    * We will refer to this as **DEV_ROOT**.
+  * **/home/\_linux_username\_/gaffer-dev** 
+    * We will refer to this as **GAFFER_DEV_ROOT**.
+  * **/home/\_linux_username\_/apps** 
+    * We will refer to this as **APPS_ROOT**.
+* We'll be unpacking and building tools like git in **DEV_ROOT**.
+* We'll be unpacking and building code related to Gaffer in **GAFFER_DEV_ROOT**. 
+* We'll be installing pre-built applications in **APPS_ROOT**.
+* Create a text file in **GAFFER_DEV_ROOT** called **dev_setup.sh**.
+  * Add the following to it.
+```bash
+
+# Setup 3Delight environment.
+unset DELIGHT
+source /home/${USER}/apps/3delight-12.0.19/.3delight_bash
+
+# Setup Arnold environment.
+PATH=":/home/${USER}/apps/arnold-4.2.11.0/bin:${PATH}"
+PYTHONPATH=":/home/${USER}/apps/arnold-4.2.11.0/python:${PYTHONPATH}"
+LD_LIBRARY_PATH=":/home/${USER}/apps/arnold-4.2.11.0/bin:${LD_LIBRARY_PATH}"
+LDFLAGS=" -L/home/${USER}/apps/arnold-4.2.11.0/bin ${LDFLAGS}"
+
+# Setup Git environment.
+PATH=":/home/${USER}/dev/local/git-2.5.0/libexec/git-core:/home/${USER}/dev/local/git-2.5.0/bin:${PATH}"
+LD_LIBRARY_PATH=":/home/${USER}/dev/local/git-2.5.0/lib64:${LD_LIBRARY_PATH}"
+
+# Setup Gaffer environment.
+PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/bin:${PATH}"
+LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib:${LD_LIBRARY_PATH}"
+LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
+
+```
+
+### Install Eclipse
+
+* I use the latest C++ version of eclipse for Linux (64 bit), which is (mars-1) eclipse-cpp-mars-1-linux-gtk-x86_64.tar.gz. Other versions will also work.
+* This can be downloaded from [www.eclipse.org](http://www.eclipse.org).
+* Installing it is just a matter of unpacking it into **APPS_ROOT**.
+
+
 
 ### Update Git and Scons Versions
 
-* Download the latest versions of Git and Scons.
+* I use Git version 2.5.0 and Scons version 2.4.1. But other versions close to these will also likely work.
 * Build and install Git.
 * Scons will be built later down below.
 * Details on how to build Git and how to adjust your shell environment script will be described here at a later time.
