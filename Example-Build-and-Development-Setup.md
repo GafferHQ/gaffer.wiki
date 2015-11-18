@@ -43,7 +43,9 @@ LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDF
 
 ```
 * Finally I will assume you have sourced the **dev_setup.sh** script. This sets up a number environment variables for us. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
-  * **source /home/${USER}/gaffer-dev/dev_setup.sh**
+```bash
+source /home/${USER}/gaffer-dev/dev_setup.sh
+```
 
 
 ### Install Eclipse
@@ -52,11 +54,25 @@ LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDF
 * This can be downloaded from [www.eclipse.org](http://www.eclipse.org).
 * Installing it is just a matter of unpacking it into **APPS_ROOT**.
 * In **APPS_ROOT/eclipse** there will be a file called eclipse.ini, you can increase the memory allocation settings for eclipse by editing this file. Currently I use the following settings.
-  * -XX:MaxPermSize=4G
-  * -Xms4G
-  * -Xmx12G
+```text
+-XX:MaxPermSize=4G
+-Xms4G
+-Xmx12G
+```
 
+### Install the 3Delight Renderer
 
+* Download the latest version of 3Delight Studio Pro from [www.3delight.com](http://www.3delight.com).
+  * 3Delight offers one free license per customer.
+* The latest version is currently 3delight-12.0.19-Linux-x86_64.tar.xz.
+* Unpack it by typing: **tar -xxvf 3delight-12.0.19-Linux-x86_64.tar.xz**
+* Install it by typing: **./install --prefix /home/${USER}/apps**
+
+### Install the Arnold Renderer
+
+* Download the latest version of Arnold SDK from [www.solidangle.com](http://www.solidangle.com).
+  * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
+* Details on how to install these and adjust your shell environment script will be described here at a later time.
 
 ### Update Git and Scons Versions
 
@@ -65,13 +81,7 @@ LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDF
 * Scons will be built later down below.
 * Details on how to build Git and how to adjust your shell environment script will be described here at a later time.
 
-### Getting 3rd Party Renderers
 
-* Download the latest version of 3Delight Studio Pro from [www.3delight.com](http://www.3delight.com).
-  * 3Delight offers one free license per customer.
-* Download the latest version of Arnold SDK from [www.solidangle.com](http://www.solidangle.com).
-  * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
-* Details on how to install these and adjust your shell environment script will be described here at a later time.
 
 ### Getting Source Code
 
