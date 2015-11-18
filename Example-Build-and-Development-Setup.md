@@ -79,7 +79,12 @@ cd 3delight-12.0.19-Linux-x86_64
 
 * Download the latest version of Arnold SDK from [www.solidangle.com](http://www.solidangle.com).
   * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
-* Details on how to install these and adjust your shell environment script will be described here at a later time.
+* The latest version is currently Arnold-4.2.11.0-linux.tgz.
+* Go to the directory containing the download file and install it by typing:
+```bash
+mkdir -p /home/${USER}/apps/arnold-4.2.11.0
+tar -xzvf Arnold-4.2.11.0-linux.tgz -C /home/${USER}/apps/arnold-4.2.11.0
+```
 
 ### Update Git and Scons Versions
 
