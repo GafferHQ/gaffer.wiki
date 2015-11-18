@@ -13,6 +13,9 @@ This is my example setup to build or develop code specifically for the Gaffer pr
   * **/home/${USER}/apps** 
     * We will refer to this as **APPS_ROOT**.
     * We'll be installing pre-built applications in here.
+
+### Create an Environment Setup Script
+
 * Create a text file in **GAFFER_DEV_ROOT** called **dev_setup.sh**.
   * Add the following bash code to it and save it.
 
@@ -39,7 +42,7 @@ LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib
 LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
 
 ```
-* Finally I will assume you have sourced the **dev_setup.sh** script. This sets up a number environment variables for us. To source this script, simply type the following in a shell. All of the steps below assume that we working from this shell.
+* Finally I will assume you have sourced the **dev_setup.sh** script. This sets up a number environment variables for us. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
   * **source /home/${USER}/gaffer-dev/dev_setup.sh**
 
 
