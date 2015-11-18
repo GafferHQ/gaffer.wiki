@@ -65,8 +65,15 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 * Download the latest version of 3Delight Studio Pro from [www.3delight.com](http://www.3delight.com).
   * 3Delight offers one free license per customer.
 * The latest version is currently 3delight-12.0.19-Linux-x86_64.tar.xz.
-* Unpack it by typing: **tar -xxvf 3delight-12.0.19-Linux-x86_64.tar.xz**
-* Install it by typing: **./install --prefix /home/${USER}/apps**
+* Go to the directory containing the download file and unpack it by typing:
+```bash
+tar -xxvf 3delight-12.0.19-Linux-x86_64.tar.xz
+```
+* Install it by typing:
+```bash
+cd 3delight-12.0.19-Linux-x86_64
+./install --prefix /home/${USER}/apps
+```
 
 ### Install the Arnold Renderer
 
