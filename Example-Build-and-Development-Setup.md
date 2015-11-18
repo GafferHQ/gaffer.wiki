@@ -2,19 +2,21 @@
 
 This is my example setup to build or develop code specifically for the Gaffer project on CentOS Linux 7. It doesn't cover modifying other dependent projects like Cortex. I will assume that you already have a GitHub account. It's pretty painless to sign up for GitHub.
 
-* I will assume that your Linux username is **linux_username**, and your GitHub username is **github_username**.
+* I will refer to your Linux username as **USER**, and your GitHub username as **GITHUB_USER**.
 * Create the following directories.
-  * **/home/\_linux_username\_/dev** 
+  * **/home/${USER}/dev** 
     * We will refer to this as **DEV_ROOT**.
-  * **/home/\_linux_username\_/gaffer-dev** 
+    * We'll be unpacking and building tools like git in here.
+  * **/home/${USER}/gaffer-dev** 
     * We will refer to this as **GAFFER_DEV_ROOT**.
-  * **/home/\_linux_username\_/apps** 
+    * We'll be unpacking and building code related to Gaffer in here. 
+  * **/home/${USER}/apps** 
     * We will refer to this as **APPS_ROOT**.
-* We'll be unpacking and building tools like git in **DEV_ROOT**.
-* We'll be unpacking and building code related to Gaffer in **GAFFER_DEV_ROOT**. 
-* We'll be installing pre-built applications in **APPS_ROOT**.
+    * We'll be installing pre-built applications in here.
 * Create a text file in **GAFFER_DEV_ROOT** called **dev_setup.sh**.
-  * Add the following to it.
+  * Add the following bash code to it and save it.
+
+**dev_setup.sh** contents
 ```bash
 
 # Setup 3Delight environment.
@@ -37,6 +39,9 @@ LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib
 LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
 
 ```
+* Finally I will assume you have sourced the **dev_setup.sh** script. This sets up a number environment variables for us. To source this script, simply type the following in a shell. All of the steps below assume that we working from this shell.
+  * **source /home/${USER}/gaffer-dev/dev_setup.sh**
+
 
 ### Install Eclipse
 
