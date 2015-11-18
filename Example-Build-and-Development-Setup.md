@@ -51,6 +51,10 @@ LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDF
 * I use the latest C++ version of eclipse for Linux (64 bit), which is (mars-1) eclipse-cpp-mars-1-linux-gtk-x86_64.tar.gz. Other versions will also work.
 * This can be downloaded from [www.eclipse.org](http://www.eclipse.org).
 * Installing it is just a matter of unpacking it into **APPS_ROOT**.
+* In **APPS_ROOT/eclipse** there will be a file called eclipse.ini, you can increase the memory allocation settings for eclipse by editing this file. Currently I use the following settings.
+  * -XX:MaxPermSize=4G
+  * -Xms4G
+  * -Xmx12G
 
 
 
