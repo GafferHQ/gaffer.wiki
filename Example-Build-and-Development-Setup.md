@@ -16,6 +16,8 @@ This is my example setup to build or develop code specifically for the Gaffer pr
 
 ### Create an Environment Setup Script
 
+* We will use a bash script to set up a number of environment variables for us.
+  * This will allow us to build and run binaries which are yet to be built and installed below.
 * Create a text file in **GAFFER_DEV_ROOT** called **dev_setup.sh**.
   * Add the following bash code to it and save it.
 
@@ -42,7 +44,7 @@ LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib
 LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
 
 ```
-* Finally I will assume you have sourced the **dev_setup.sh** script. This sets up a number environment variables for us. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
+* Finally I will assume you have sourced the **dev_setup.sh** script. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
