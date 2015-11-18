@@ -24,6 +24,9 @@ This is my example setup to build or develop code specifically for the Gaffer pr
 **dev_setup.sh** contents
 ```bash
 
+# Setup Eclipse.
+alias eclipse="/home/${USER}/apps/eclipse/eclipse"
+
 # Setup 3Delight environment.
 unset DELIGHT
 source /home/${USER}/apps/3delight-12.0.19/.3delight_bash
