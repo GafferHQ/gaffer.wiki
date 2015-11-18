@@ -1,3 +1,11 @@
+### Table of Contents
+* [Assumptions]()
+* [Create an Environment Setup Script](https://github.com/ImageEngine/gaffer/wiki/Example-Build-and-Development-Setup#create-an-environment-setup-script)
+* [Install Eclipse]()
+* [Install the 3Delight Renderer]()
+* [Install the Arnold Renderer]()
+
+
 ### Assumptions
 
 This is my example setup to build or develop code specifically for the Gaffer project on CentOS Linux 7. It doesn't cover modifying other dependent projects like Cortex. I will assume that you already have a GitHub account. It's pretty painless to sign up for GitHub.
