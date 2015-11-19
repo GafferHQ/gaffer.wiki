@@ -4,7 +4,8 @@
 * [Install Eclipse](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-eclipse)
 * [Install the 3Delight Renderer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-3delight-renderer)
 * [Install the Arnold Renderer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-arnold-renderer)
-
+* [Build and Install Git](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-git)
+* [Install the Gaffer Dependencies](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-gaffer-dependencies)
 
 ### Assumptions
 
@@ -113,14 +114,16 @@ cd /home/${USER}/dev/git-2.5.0
 ./configure --prefix=/home/${USER}/dev/local/git-2.5.0
 make install
 ```
-* Details on how to build Git and how to adjust your shell environment script will be described here at a later time.
 
+### Install the GafferDependencies
+
+* Download the latest prebuilt dependencies from the [gafferDependencies](https://github.com/johnhaddon/gafferDependencies/releases) project. 
+  * Currently the latest version is gafferDependencies-0.15.0.0-linux.tar.gz.
 
 
 ### Getting Source Code
 
-* Download the latest prebuilt dependencies from the [gafferDependencies](https://github.com/johnhaddon/gafferDependencies/releases) project. 
-  * Currently the latest version is gafferDependencies-0.15.0.0-linux.tar.gz.
+
 
 * Fork the ImageEngine/gaffer repository with your GitHub account. 
   * Simply log into your GitHub account and then navigate to the ImageEngine/gaffer reposity. 
