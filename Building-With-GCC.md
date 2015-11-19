@@ -164,11 +164,11 @@ git clone https://github.com/ImageEngine/cortex.git
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-* Unpack the downloaded file by typing:
+* Goto to directory with the downloaded file and unpack it by typing the following:
 ```bash
 tar -xzvf scons-2.4.1.tar.gz -C /home/${USER}/gaffer-dev
 ```
-* Install it directly into the python directories inside the **gafferDependencies** directory.
+* Install it directly into the python directories inside the **gafferDependencies** directory, by typing the following.
 ```bash
 cd /home/${USER}/gaffer-dev/scons-2.4.1
 python setup.py install
@@ -176,4 +176,11 @@ python setup.py install
 
 ### Building Gaffer
 
-* This will be filled in soon.
+* Make sure to source the **dev_setup.sh** environment script by typing the following:
+```bash
+source /home/${USER}/gaffer-dev/dev_setup.sh
+```
+* Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory.
+```bash
+scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=48
+```
