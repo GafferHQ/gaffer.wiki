@@ -185,13 +185,13 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 options.Add(
 	"RMAN_ROOT",
 	"The directory in which your RenderMan renderer is installed. Used to build GafferRenderMan.",
-	"/home/raindrop/apps/3delight-12.0.19/Linux-x86_64",
+	"/home/${USER}/apps/3delight-12.0.19/Linux-x86_64",
 )
 
 options.Add(
 	"ARNOLD_ROOT",
 	"The directory in which Arnold is installed. Used to build GafferArnold",
-	"/home/raindrop/apps/arnold-4.2.11.0",
+	"/home/${USER}/apps/arnold-4.2.11.0",
 )
 ```
 * Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
