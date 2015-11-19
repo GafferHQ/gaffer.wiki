@@ -182,7 +182,7 @@ python setup.py install
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-* Modify the **SConstruct** file in **/home/${USER}/gaffer-dev/gaffer** so that it contains the paths to our 3Delight and Arnold renderer. Search the file for **RMAN_ROOT** and **ARNOLD_ROOT** and modify their options as follows.
+* Modify the **SConstruct** file in **/home/${USER}/gaffer-dev/gaffer** so that it contains the paths to our 3Delight and Arnold renderer. Search the file for **RMAN_ROOT** and **ARNOLD_ROOT** and modify their options as follows. This allows scons to build the plugin modules for renderman and arnold. 
 ```python
 options.Add(
 	"RMAN_ROOT",
@@ -196,6 +196,7 @@ options.Add(
 	"/home/${USER}/apps/arnold-4.2.11.0",
 )
 ```
+* Note that there are other ways to do the previous step. For example we could have used an options file, or we could have passed these arguments directly to scons. However for my use case this seemed to be the easiest. Make sure to not push these SConstruct modifications upstream, as other people will have installed their renderers in different locations.
 * Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
 ```bash
 scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=10
