@@ -178,7 +178,7 @@ python setup.py install
 
 ### Building Gaffer
 
-* Make sure to source the **dev_setup.sh** environment script by typing the following:
+* Make sure you have sourced the **dev_setup.sh** environment script by typing the following:
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
@@ -197,13 +197,23 @@ options.Add(
 )
 ```
 * Note that there are other ways to do the previous step. For example we could have used an options file, or we could have passed these arguments directly to scons. However for my use case this seemed to be the easiest. Make sure to not push these SConstruct modifications upstream, as other people will have installed their renderers in different locations.
-* Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
+* Now we can navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
 ```bash
 scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=10
 ```
+
 ### Running Gaffer
 
-* Coming Soon.
+* Make sure you have sourced the **dev_setup.sh** environment script by typing the following:
+```bash
+source /home/${USER}/gaffer-dev/dev_setup.sh
+```
+* Navigate to the gafferDependencies bin directory and run gaffer by typing the following.
+```bash
+cd /home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux
+./gaffer
+```
+* If you see the gaffer ui appear, then you have successfully build gaffer. Congrats!
 
 ### Setup Eclipse
 
