@@ -236,6 +236,6 @@ eclipse
   * Goto the **Properties for gaffer** by right clicking the top level folder and selecting **Properties**.
   * On the left navigate to **C/C++ General/Paths and Symbols**.
   * On the right panel, in the **includes** tab, select **GNU C++**.
-  * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...***. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
+  * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...**. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
   * Repeat the prevous step again, but choose **gaffer/cortex/include** this time.
 
