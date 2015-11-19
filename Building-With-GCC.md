@@ -213,8 +213,22 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 cd /home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux
 ./gaffer
 ```
-* If you see the gaffer ui appear, then you have successfully build gaffer. Congrats!
+* If you see the gaffer ui appear, then you have successfully built gaffer. Congrats!
 
 ### Setup Eclipse
 
-* Coming soon.
+* Symlink the cortex source into the gaffer source directory, by typing the following:
+```bash
+ln -s /home/${USER}/gaffer-dev/cortex/ /home/${USER}/gaffer-dev/gaffer/cortex
+```
+* Start eclipse by typing the following:
+```bash
+eclipse
+```
+* Choose a directory for the eclipse workspace. The following is an example.
+```text
+/home/${USER}/dev/eclipse_workspaces/gaffer
+```
+* Create a project with **File->New->Make File Project with Existing Code**.
+* Choose the **Linux GCC** toolchain.
+* Choose **/home/${USER}/gaffer-dev/gaffer** as the existing code location.
