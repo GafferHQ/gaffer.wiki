@@ -141,12 +141,18 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
   * Now clone your fork of gaffer by typing: 
 ```bash
+cd /home/${USER}/gaffer-dev
 git clone https://github.com/GITHUB_USER/gaffer.git
 ```
 
-### Clone the Gaffer Repository
+### Clone the Cortex Repository
 
-* At this point we have all the source code needed to build gaffer. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that locally. However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly, without forking it.
+* When building Gaffer we will be linking to the pre-built Cortex libraries in the GafferDependencies project installed above. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that fork locally. 
+* However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly. You can clone it directly as follows:
+```bash
+cd /home/${USER}/gaffer-dev
+git clone https://github.com/ImageEngine/cortex.git
+```
 
 ### Compiling Gaffer
 
