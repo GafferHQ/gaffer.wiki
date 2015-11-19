@@ -12,6 +12,7 @@
 * [Building Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#building-gaffer)
 * [Running Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#running-gaffer)
 * [Setup Eclipse](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#setup-eclipse)
+* [Next Steps](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#next-steps)
 
 ### Assumptions
 
@@ -243,3 +244,13 @@ eclipse
   * Exit the **Properties for gaffer** dialog by clicking the **OK** button.
   * Choose "yes" when it to rebuild the index for the project. 
   * Note, you can rebuild the index for the project at any time by right clicking on the top level directory for the project and selecting **Index->Rebuild**.
+* After the indexing is complete, you should be able to navigate and refactor the C++ properly. Google eclipse c++ refactoring/navigation for tips.
+
+### Next Steps
+
+* You should now be able to modify and refactor the C++ code with eclipse, build it, and also execute the gaffer binary.
+* At this point you'll want to get familiar with git practices. GitHub has some nice documentation on these topics.
+  * How do I work with branches?
+  * How can I submit a pull request?
+  * How can I submit multiple pull requests properly?
+  * How can I update my forked repositories?
