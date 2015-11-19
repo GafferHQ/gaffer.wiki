@@ -102,11 +102,17 @@ mkdir -p /home/${USER}/apps/arnold-4.2.11.0
 tar -xzvf Arnold-4.2.11.0-linux.tgz -C /home/${USER}/apps/arnold-4.2.11.0
 ```
 
-### Update Git and Scons Versions
+### Build and Install Git
 
-* I use Git version 2.5.0 and Scons version 2.4.1. But other versions close to these will also likely work.
-* Build and install Git.
-* Scons will be built later down below.
+* I use Git version 2.5.0. But more recent versions will also work.
+* Download the git source tarball, **git-2.5.0.tar.gz**, from [git-scm.com](https://git-scm.com/).
+* Go to the directory containing the download file and install it by typing:
+```bash
+tar -xzvf git-2.5.0.tar.gz -C /home/${USER}/dev
+cd /home/${USER}/dev/git-2.5.0
+./configure --prefix=/home/${USER}/dev/local/git-2.5.0
+make install
+```
 * Details on how to build Git and how to adjust your shell environment script will be described here at a later time.
 
 
