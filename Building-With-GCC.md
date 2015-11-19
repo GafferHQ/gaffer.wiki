@@ -124,18 +124,26 @@ cd /home/${USER}/dev/git-2.5.0
 make install
 ```
 
-### Getting Source Code
+### Clone the Gaffer Repository
 
-* Fork the ImageEngine/gaffer repository with your GitHub account. 
-  * Simply log into your GitHub account and then navigate to the ImageEngine/gaffer repository. 
+* Fork the **ImageEngine/gaffer** repository with your GitHub account. 
+  * Simply log into your GitHub account and then navigate to the **ImageEngine/gaffer** repository. 
   * In the top right area of the page you should see a button labelled "Fork". Click it. 
   * Now when you navigate to your GitHub profile page, you will see the gaffer project listed under your "Popular Repositories".
 
 * Locally clone your fork of gaffer to your machine.
-  * In your browser navigate to your gaffer fork, \_GitHub_username\_/gaffer, and copy the clone URL. It will look something like this: https://github.com/_GitHub_username_/gaffer.git
+  * In your browser navigate to your gaffer fork, **GITHUB_USER/gaffer**, and copy the clone URL. It will look something like this: **https://github.com/GITHUB_USER/gaffer.git**
   * In your shell navigate to a directory where you'd like to clone the repo.
-  * S
-  * Type: git clone https://github.com/_GitHub_username_/gaffer.git
+  * Source the environment script created above again. This will ensure that we use the recently installed git version.
+```bash
+source /home/${USER}/gaffer-dev/dev_setup.sh
+```
+  * Now clone your fork of gaffer by typing: 
+```bash
+git clone https://github.com/GITHUB_USER/gaffer.git
+```
+
+### Clone the Gaffer Repository
 
 * At this point we have all the source code needed to build gaffer. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that locally. However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly, without forking it.
 
