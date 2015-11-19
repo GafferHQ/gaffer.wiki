@@ -116,7 +116,7 @@ tar -xzvf gafferDependencies-0.15.0.0-linux.tar.gz  -C /home/${USER}/gaffer-dev
 ### Build and Install Git
 
 * I use Git version 2.5.0. But more recent versions will also work.
-* Download the git source tarball, **git-2.5.0.tar.gz**, from [git-scm.com](https://git-scm.com/).
+* Download the source code tarball, **git-2.5.0.tar.gz**, from [git-scm.com](https://git-scm.com/).
 * Go to the directory containing the downloaded file and install it by typing:
 ```bash
 tar -xzvf git-2.5.0.tar.gz -C /home/${USER}/dev
@@ -152,6 +152,24 @@ git clone https://github.com/GITHUB_USER/gaffer.git
 ```bash
 cd /home/${USER}/gaffer-dev
 git clone https://github.com/ImageEngine/cortex.git
+```
+
+### Build and Install Scons
+
+* I use Scons version 2.4.1. But other versions will also work.
+* Download the source code tarball, **scons-2.4.1.tar.gz**, from [http://www.scons.org/](https://http://www.scons.org/).
+* Make sure to source the **dev_setup.sh** environment script create above. This will ensure that when we type python in the terminal, we will pick up the python binaries in our gafferDependencies directory installed above.
+ ```bash
+source /home/${USER}/gaffer-dev/dev_setup.sh
+```
+* Unpack the downloaded file by typing:
+```bash
+tar -xzvf scons-2.4.1.tar.gz -C /home/${USER}/gaffer-dev
+```
+* Install it directly into the python directories inside the gafferDependencies directory.
+```bash
+cd /home/${USER}/gaffer-dev/scons-2.4.1
+python setup.py install
 ```
 
 ### Compiling Gaffer
