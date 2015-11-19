@@ -238,4 +238,5 @@ eclipse
   * On the right panel, in the **includes** tab, select **GNU C++**.
   * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...**. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
   * Repeat the prevous step again, but choose **gaffer/cortex/include** this time.
-
+  * Click on **Add..** again. Then in the popup click on **File System...**. Then choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/include**. Click **OK**. And Click **OK** again.
+  * Repease the previous step again, but choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/appleseed/include** this time.
