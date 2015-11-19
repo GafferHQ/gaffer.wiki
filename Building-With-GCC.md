@@ -4,8 +4,9 @@
 * [Install Eclipse](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-eclipse)
 * [Install the 3Delight Renderer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-3delight-renderer)
 * [Install the Arnold Renderer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-arnold-renderer)
+* [Install the Gaffer Dependencies](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-gafferdependencies)
 * [Build and Install Git](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-git)
-* [Install the Gaffer Dependencies](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-gaffer-dependencies)
+
 
 ### Assumptions
 
@@ -102,6 +103,14 @@ cd 3delight-12.0.19-Linux-x86_64
 mkdir -p /home/${USER}/apps/arnold-4.2.11.0
 tar -xzvf Arnold-4.2.11.0-linux.tgz -C /home/${USER}/apps/arnold-4.2.11.0
 ```
+### Install the GafferDependencies
+
+* Download the latest prebuilt gaffer dependencies from the [gafferDependencies](https://github.com/johnhaddon/gafferDependencies/releases) project. 
+  * Currently the latest version is gafferDependencies-0.15.0.0-linux.tar.gz.
+* Go to the directory containing the downloaded file and install it by typing.
+```bash
+tar -xzvf gafferDependencies-0.15.0.0-linux.tar.gz  -C /home/${USER}/gaffer-dev
+```
 
 ### Build and Install Git
 
@@ -115,10 +124,7 @@ cd /home/${USER}/dev/git-2.5.0
 make install
 ```
 
-### Install the GafferDependencies
 
-* Download the latest prebuilt dependencies from the [gafferDependencies](https://github.com/johnhaddon/gafferDependencies/releases) project. 
-  * Currently the latest version is gafferDependencies-0.15.0.0-linux.tar.gz.
 
 
 ### Getting Source Code
