@@ -8,7 +8,7 @@
 * [Build and Install Git](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-git)
 * [Clone the Gaffer Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-gaffer-repository)
 * [Clone the Cortex Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-cortex-repository)
-* [Build and Instal Scons](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-scons)
+* [Build and Install Scons](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-scons)
 * [Building Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#building-gaffer)
 * [Running Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#running-gaffer)
 * [Setup Eclipse](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#setup-eclipse)
