@@ -8,6 +8,7 @@
 * [Build and Install Git](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-git)
 * [Clone the Gaffer Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-gaffer-repository)
 * [Clone the Cortex Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-cortex-repository)
+* [Build and Instal Scons](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-scons)
 
 ### Assumptions
 
@@ -147,7 +148,7 @@ git clone https://github.com/GITHUB_USER/gaffer.git
 
 ### Clone the Cortex Repository
 
-* When building Gaffer we will be linking to the pre-built Cortex libraries in the GafferDependencies project installed above. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that fork locally. 
+* When building Gaffer we will be linking to the pre-built Cortex libraries in the **gafferDependencies** project installed above. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that fork locally. 
 * However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly. You can clone it directly as follows:
 ```bash
 cd /home/${USER}/gaffer-dev
@@ -158,15 +159,15 @@ git clone https://github.com/ImageEngine/cortex.git
 
 * I use Scons version 2.4.1. But other versions will also work.
 * Download the source code tarball, **scons-2.4.1.tar.gz**, from [http://www.scons.org/](https://http://www.scons.org/).
-* Make sure to source the **dev_setup.sh** environment script create above. This will ensure that when we type python in the terminal, we will pick up the python binaries in our gafferDependencies directory installed above.
- ```bash
+* Make sure to source the **dev_setup.sh** environment script create above. This will ensure that when we type python in the terminal, we will pick up the python binaries in our **gafferDependencies** directory, installed above.
+```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
 * Unpack the downloaded file by typing:
 ```bash
 tar -xzvf scons-2.4.1.tar.gz -C /home/${USER}/gaffer-dev
 ```
-* Install it directly into the python directories inside the gafferDependencies directory.
+* Install it directly into the python directories inside the *gafferDependencies* directory.
 ```bash
 cd /home/${USER}/gaffer-dev/scons-2.4.1
 python setup.py install
