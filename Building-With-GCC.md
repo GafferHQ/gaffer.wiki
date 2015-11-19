@@ -180,7 +180,21 @@ python setup.py install
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-* Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory.
+* Modify the **SConstruct** file in **/home/${USER}/gaffer-dev/gaffer** so that it contains the paths to our 3Delight and Arnold renderer. Search the file for **RMAN_ROOT** and **ARNOLD_ROOT** and modify their options as follows.
+```python
+options.Add(
+	"RMAN_ROOT",
+	"The directory in which your RenderMan renderer is installed. Used to build GafferRenderMan.",
+	"/home/raindrop/apps/3delight-12.0.19/Linux-x86_64",
+)
+
+options.Add(
+	"ARNOLD_ROOT",
+	"The directory in which Arnold is installed. Used to build GafferArnold",
+	"/home/raindrop/apps/arnold-4.2.11.0",
+)
+```
+* Navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
 ```bash
-scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=48
+scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=10
 ```
