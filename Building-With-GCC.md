@@ -6,7 +6,8 @@
 * [Install the Arnold Renderer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-arnold-renderer)
 * [Install the Gaffer Dependencies](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#install-the-gafferdependencies)
 * [Build and Install Git](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-git)
-
+* [Clone the Gaffer Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-gaffer-repository)
+* [Clone the Cortex Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-cortex-repository)
 
 ### Assumptions
 
