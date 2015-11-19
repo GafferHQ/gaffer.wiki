@@ -10,6 +10,7 @@
 * [Clone the Cortex Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-cortex-repository)
 * [Build and Instal Scons](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-scons)
 * [Building Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#building-gaffer)
+* [Setup Eclipse](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#setup-eclipse)
 
 ### Assumptions
 
@@ -198,3 +199,7 @@ options.Add(
 ```bash
 scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=10
 ```
+
+### Setup Eclipse
+
+* This is coming soon.
