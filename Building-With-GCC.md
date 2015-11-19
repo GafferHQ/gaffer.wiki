@@ -83,7 +83,7 @@ tar -xzvf eclipse-cpp-mars-1-linux-gtk-x86_64.tar.gz -C /home/${USER}/apps
 * Download the latest version of 3Delight Studio Pro from [www.3delight.com](http://www.3delight.com).
   * 3Delight offers one free license per customer.
 * The latest version is currently 3delight-12.0.19-Linux-x86_64.tar.xz.
-* Go to the directory containing the download file and unpack it by typing:
+* Go to the directory containing the downloaded file and unpack it by typing:
 ```bash
 tar -xxvf 3delight-12.0.19-Linux-x86_64.tar.xz
 ```
@@ -98,7 +98,7 @@ cd 3delight-12.0.19-Linux-x86_64
 * Download the latest version of Arnold SDK from [www.solidangle.com](http://www.solidangle.com).
   * Solid Angle offers one trial license per customer. It doesn't expire but it places a watermark on rendered images after 15 days.
 * The latest version is currently Arnold-4.2.11.0-linux.tgz.
-* Go to the directory containing the download file and install it by typing:
+* Go to the directory containing the downloaded file and install it by typing:
 ```bash
 mkdir -p /home/${USER}/apps/arnold-4.2.11.0
 tar -xzvf Arnold-4.2.11.0-linux.tgz -C /home/${USER}/apps/arnold-4.2.11.0
@@ -116,7 +116,7 @@ tar -xzvf gafferDependencies-0.15.0.0-linux.tar.gz  -C /home/${USER}/gaffer-dev
 
 * I use Git version 2.5.0. But more recent versions will also work.
 * Download the git source tarball, **git-2.5.0.tar.gz**, from [git-scm.com](https://git-scm.com/).
-* Go to the directory containing the download file and install it by typing:
+* Go to the directory containing the downloaded file and install it by typing:
 ```bash
 tar -xzvf git-2.5.0.tar.gz -C /home/${USER}/dev
 cd /home/${USER}/dev/git-2.5.0
@@ -124,21 +124,17 @@ cd /home/${USER}/dev/git-2.5.0
 make install
 ```
 
-
-
-
 ### Getting Source Code
 
-
-
 * Fork the ImageEngine/gaffer repository with your GitHub account. 
-  * Simply log into your GitHub account and then navigate to the ImageEngine/gaffer reposity. 
+  * Simply log into your GitHub account and then navigate to the ImageEngine/gaffer repository. 
   * In the top right area of the page you should see a button labelled "Fork". Click it. 
   * Now when you navigate to your GitHub profile page, you will see the gaffer project listed under your "Popular Repositories".
 
 * Locally clone your fork of gaffer to your machine.
   * In your browser navigate to your gaffer fork, \_GitHub_username\_/gaffer, and copy the clone URL. It will look something like this: https://github.com/_GitHub_username_/gaffer.git
   * In your shell navigate to a directory where you'd like to clone the repo.
+  * S
   * Type: git clone https://github.com/_GitHub_username_/gaffer.git
 
 * At this point we have all the source code needed to build gaffer. However for eclipse C++ parsing, I also like to download the Cortex source code. The steps are similar to gaffer described above. You can fork the ImageEngine/cortex repo, and then clone that locally. However because I don't modify cortex, I just clone the ImageEngine/cortex repo directly, without forking it.
