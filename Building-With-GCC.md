@@ -76,7 +76,7 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 ```bash
 tar -xzvf eclipse-cpp-mars-1-linux-gtk-x86_64.tar.gz -C /home/${USER}/apps
 ```
-* In **APPS_ROOT/eclipse** there will be a file called eclipse.ini, you can increase the memory allocation settings for eclipse by editing this file. Currently I use the following settings.
+* In **APPS_ROOT/eclipse** there will be a file called **eclipse.ini**, you can increase the memory allocation settings for eclipse by editing this file. Currently I use the following settings.
 ```text
 -XX:MaxPermSize=4G
 -Xms4G
