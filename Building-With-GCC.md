@@ -9,6 +9,7 @@
 * [Clone the Gaffer Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-gaffer-repository)
 * [Clone the Cortex Repository](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#clone-the-cortex-repository)
 * [Build and Instal Scons](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#build-and-install-scons)
+* [Building Gaffer](https://github.com/ImageEngine/gaffer/wiki/Building-With-GCC#building-gaffer)
 
 ### Assumptions
 
@@ -167,12 +168,12 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 ```bash
 tar -xzvf scons-2.4.1.tar.gz -C /home/${USER}/gaffer-dev
 ```
-* Install it directly into the python directories inside the *gafferDependencies* directory.
+* Install it directly into the python directories inside the **gafferDependencies** directory.
 ```bash
 cd /home/${USER}/gaffer-dev/scons-2.4.1
 python setup.py install
 ```
 
-### Compiling Gaffer
+### Building Gaffer
 
 * This will be filled in soon.
