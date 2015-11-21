@@ -234,16 +234,21 @@ eclipse
 * Choose the **Linux GCC** toolchain.
 * Choose **/home/${USER}/gaffer-dev/gaffer** as the existing code location.
 * Now we need to setup the include directories, so that eclipse can index the C++ code properly.
-  * Goto the **Properties for gaffer** by right clicking the top level folder and selecting **Properties**.
-  * On the left navigate to **C/C++ General/Paths and Symbols**.
-  * On the right panel, in the **includes** tab, select **GNU C++**.
-  * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...**. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
-  * Repeat the prevous step again, but choose **gaffer/cortex/include** this time.
-  * Click on **Add..** again. Then in the popup click on **File System...**. Then choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/include**. Click **OK**. And Click **OK** again.
-  * Repease the previous step again, but choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/appleseed/include** this time.
+  * Navigate to the panel containing all our include settings.
+    * Goto the **Properties for gaffer** by right clicking the top level folder and selecting **Properties**.
+    * On the left navigate to **C/C++ General/Paths and Symbols**.
+    * On the right panel, in the **includes** tab, select **GNU C++**.
+  * Now we can setup our workspace includes.
+    * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...**. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
+    * Repeat the prevous step again, but choose **gaffer/cortex/include**.
+  * Now we can setup our filesystem includes.
+    * Click on **Add..** again. Then in the popup click on **File System...**. Then choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/include**. Click **OK**. And Click **OK** again.
+    * Repeat the previous step again, but choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/appleseed/include**.
+    * Repeat the previous step again, but choose **/home/${USER}/apps/arnold-4.2.11.0/include**.
+    * Repeat the previous step again, but choose **/home/${USER}/apps/3delight-12.0.19/Linux-x86_64/include**
   * Exit the **Properties for gaffer** dialog by clicking the **OK** button.
-  * Choose "yes" when it to rebuild the index for the project. 
-  * Note, you can rebuild the index for the project at any time by right clicking on the top level directory for the project and selecting **Index->Rebuild**.
+    * Choose "yes" when it to rebuild the index for the project. 
+    * Note, you can rebuild the index for the project at any time by right clicking on the top level directory for the project and selecting **Index->Rebuild**.
 * After the indexing is complete, you should be able to navigate and refactor the C++ properly. The internet contains a lot of information on eclipse's c++ refactoring/navigation features.
 
 ### Next Steps
