@@ -249,7 +249,7 @@ eclipse
   * Exit the **Properties for gaffer** dialog by clicking the **OK** button.
     * Choose "yes" when it to rebuild the index for the project. 
     * Note, you can rebuild the index for the project at any time by right clicking on the top level directory for the project and selecting **Index->Rebuild**.
-* After the indexing is complete, you should be able to navigate and refactor the C++ properly. The internet contains a lot of information on eclipse's c++ refactoring/navigation features.
+* After the indexing is complete, you should be able to navigate and refactor the C++ code with ease. The internet contains a lot of information on eclipse's C++ refactoring and navigation features.
 
 ### Next Steps
 
