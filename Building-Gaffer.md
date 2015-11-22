@@ -62,12 +62,14 @@ PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/bin:${PATH}"
 LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib:${LD_LIBRARY_PATH}"
 LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
 
+# Alias to build gaffer. 
+alias build_gaffer="scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux RMAN_ROOT=/home/${USER}/apps/3delight-12.0.19/Linux-x86_64 ARNOLD_ROOT=/home/${USER}/apps/arnold-4.2.11.0"
+
 ```
 * Finally I will assume you have sourced the **dev_setup.sh** script. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-
 
 ### Install Eclipse
 
