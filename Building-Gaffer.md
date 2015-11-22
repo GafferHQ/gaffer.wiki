@@ -185,7 +185,7 @@ python setup.py install
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-* Now we can navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.) Note we are using the **build_gaffer** alias which is declared in the above **dev_setup.sh** environment script.
+* Now we can navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.) Note we are using the **build_gaffer** alias which was declared in the above **dev_setup.sh** environment script.
 ```bash
 build_gaffer build --jobs=10
 ```
