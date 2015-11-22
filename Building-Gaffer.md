@@ -58,12 +58,12 @@ PATH=":/home/${USER}/dev/local/git-2.5.0/libexec/git-core:/home/${USER}/dev/loca
 LD_LIBRARY_PATH=":/home/${USER}/dev/local/git-2.5.0/lib64:${LD_LIBRARY_PATH}"
 
 # Setup Gaffer environment.
-PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/bin:${PATH}"
-LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib:${LD_LIBRARY_PATH}"
-LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/lib ${LDFLAGS}"
+PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux/bin:${PATH}"
+LD_LIBRARY_PATH=":/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux/lib:${LD_LIBRARY_PATH}"
+LDFLAGS=" -L/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux/lib ${LDFLAGS}"
 
 # Alias to build gaffer. 
-alias build_gaffer="scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux RMAN_ROOT=/home/${USER}/apps/3delight-12.0.19/Linux-x86_64 ARNOLD_ROOT=/home/${USER}/apps/arnold-4.2.11.0"
+alias build_gaffer="scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux RMAN_ROOT=/home/${USER}/apps/3delight-12.0.19/Linux-x86_64 ARNOLD_ROOT=/home/${USER}/apps/arnold-4.2.11.0"
 
 ```
 * Finally I will assume you have sourced the **dev_setup.sh** script. To source this script, simply type the following in a shell. All of the steps below assume that we are working from this shell.
@@ -114,10 +114,10 @@ tar -xzvf Arnold-4.2.11.0-linux.tgz -C /home/${USER}/apps/arnold-4.2.11.0
 ### Install the GafferDependencies
 
 * Download the latest prebuilt gaffer dependencies from the [gafferDependencies](https://github.com/johnhaddon/gafferDependencies/releases) project. 
-  * Currently the latest version is gafferDependencies-0.15.0.0-linux.tar.gz.
+  * Currently the latest version is gafferDependencies-0.19.0.0-linux.tar.gz.
 * Go to the directory containing the downloaded file and install it by typing.
 ```bash
-tar -xzvf gafferDependencies-0.15.0.0-linux.tar.gz  -C /home/${USER}/gaffer-dev
+tar -xzvf gafferDependencies-0.19.0.0-linux.tar.gz  -C /home/${USER}/gaffer-dev
 ```
 
 ### Build and Install Git
@@ -202,7 +202,7 @@ source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
 * Navigate to the gafferDependencies bin directory and run gaffer by typing the following.
 ```bash
-cd /home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux
+cd /home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux
 ./gaffer
 ```
 * If you see the gaffer ui appear, then you have successfully built gaffer. Congrats!
@@ -233,8 +233,8 @@ eclipse
     * Even further to the right, click on **Add...**. Then in the popup click on **Workspace...**. Then choose **gaffer/include**. Click **OK**. And Click **OK** again.
     * Repeat the prevous step again, but choose **gaffer/cortex/include**.
   * Now we can setup our filesystem includes.
-    * Click on **Add..** again. Then in the popup click on **File System...**. Then choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/include**. Click **OK**. And Click **OK** again.
-    * Repeat the previous step again, but choose **/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux/appleseed/include**.
+    * Click on **Add..** again. Then in the popup click on **File System...**. Then choose **/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux/include**. Click **OK**. And Click **OK** again.
+    * Repeat the previous step again, but choose **/home/${USER}/gaffer-dev/gafferDependencies-0.19.0.0-linux/appleseed/include**.
     * Repeat the previous step again, but choose **/home/${USER}/apps/arnold-4.2.11.0/include**.
     * Repeat the previous step again, but choose **/home/${USER}/apps/3delight-12.0.19/Linux-x86_64/include**
   * Exit the **Properties for gaffer** dialog by clicking the **OK** button.
