@@ -185,24 +185,13 @@ python setup.py install
 ```bash
 source /home/${USER}/gaffer-dev/dev_setup.sh
 ```
-* Modify the **SConstruct** file in **/home/${USER}/gaffer-dev/gaffer** so that it contains the paths to our 3Delight and Arnold renderer. Search the file for **RMAN_ROOT** and **ARNOLD_ROOT** and modify their options as follows. This allows scons to build the plugin modules for renderman and arnold. 
-```python
-options.Add(
-	"RMAN_ROOT",
-	"The directory in which your RenderMan renderer is installed. Used to build GafferRenderMan.",
-	"/home/${USER}/apps/3delight-12.0.19/Linux-x86_64",
-)
-
-options.Add(
-	"ARNOLD_ROOT",
-	"The directory in which Arnold is installed. Used to build GafferArnold",
-	"/home/${USER}/apps/arnold-4.2.11.0",
-)
-```
-* Note that there are other ways to do the previous step. For example we could have used an options file, or we could have passed these arguments directly to scons. However for my use case this seemed to be the easiest. Make sure to not push these SConstruct modifications upstream, as other people will have installed their renderers in different locations.
-* Now we can navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.)
+* Now we can navigate to the gaffer source directory and build it by typing the following. This will install the gaffer binaries directly into the **gafferDependencies** directory. (Adjust the jobs parameter to equal the number of cores you have on your machine.) Note we are using the **build_gaffer** alias which is declared in the above **dev_setup.sh** environment script.
 ```bash
-scons BUILD_DIR=/home/${USER}/gaffer-dev/gafferDependencies-0.15.0.0-linux build --jobs=10
+build_gaffer build --jobs=10
+```
+* At a later time you may want to clean out the binaries from you gaffer build, in order to perform another clean build. To clean out the binaries, simply type the following.
+```bash
+build_gaffer -c
 ```
 
 ### Running Gaffer
