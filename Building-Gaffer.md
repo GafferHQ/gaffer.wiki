@@ -1,3 +1,5 @@
+> Note : These are Shingo Takagi's personal build instructions, and do contain more steps than are necessary for a basic build, and some personal working preferences that are not essential. For instance, there is no real requirement to use Eclipse to build Gaffer, or to download Cortex or Arnold or 3delight. We encourage first-time visitors to use the simpler standard build instructions in our [README](https://github.com/ImageEngine/gaffer/blob/master/README.asciidoc) before concerning themselves with the additional detail here. We are keen to improve our standard build instructions if they prove insufficient though, so please feel free to suggest improvements.
+
 ### Table of Contents
 * [Assumptions](https://github.com/ImageEngine/gaffer/wiki/Building-Gaffer#assumptions)
 * [Create an Environment Setup Script](https://github.com/ImageEngine/gaffer/wiki/Building-Gaffer#create-an-environment-setup-script)
