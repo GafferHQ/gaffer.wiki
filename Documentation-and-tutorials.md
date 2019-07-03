@@ -8,4 +8,4 @@
 
 ### Documentation Proposals
 
-* [Managing Complex Graphs](Managing Complex Graphs) 
+* [Managing Complex Graphs](Managing-Complex-Graphs) 
