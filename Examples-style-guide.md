@@ -1,22 +1,18 @@
 This style guide describes how to style and format the text and images in a Gaffer example.
 
-<div>
-<ol>
-<li>[Backdrops](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Backdrops)</li>
-<li>[Style](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Style)</li>
-<li>[Grammar](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Grammar)</li>
-<li>[Punctuation](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Punctuation)</li>
-<li>[Word choice](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Word-choice)</li>
-<li>[Spelling](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Spelling)</li>
-<li>[Nodes](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Nodes)</li>
-<li>[Plugs](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Plugs)</li>
-<li>[Data](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Data)</li>
-<li>[API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#API)</li>
-<li>[Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Interface)</li>
-<li>[Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Actions-and-gestures)</li>
-<li>[Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#Other-formatting)</li>
-</ol>
-</div>
+1. [Backdrops](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#1-backdrops)
+2. [Style](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#2-style)
+3. [Grammar](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#3-grammar)
+4. [Punctuation](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#4-punctuation)
+5. [Word choice](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#5-word-choice)
+6. [Spelling](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#6-spelling)
+7. [Nodes](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#7-nodes)
+8. [Plugs](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#8-plugs)
+9. [Data](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#9-data)
+10. [API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#10-api)
+11. [Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-interface)
+12. [Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#13-actions-and-gestures)
+13. [Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#14-other-formatting)
 
 # 1. Backdrops
 ![An example's titular Backdrop](.github/wiki-images/titular-backdrop.png)
@@ -46,7 +42,7 @@ root["Backdrop"]["__uiBound"].setValue( imath.Box2f( imath.V2f( 0, 0 ), imath.V2
 Once initialized, manually adjust the height of the Backdrop to encompass its text.
 
 #### 1.4 Titular backdrops
-All examples must have a titular Backdrop, with a [properly-formatted title](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#1.2-Backdrop-title-formatting), and with body text describing what the example is showing and giving a brief rundown of how it works. For example:
+All examples must have a titular Backdrop, with a [properly-formatted title](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-backdrop-title-formatting), and with body text describing what the example is showing and giving a brief rundown of how it works. For example:
 
 > In this graph, we show a procedurally-generated Macbeth chart. We load a "MacbethTexture" reference script to generate a texture in OSL, pass the texture to a standard Appleseed shader, and then assign it to a 5:3 ratio plane.
 > To preview the scene in an IPR:
@@ -62,7 +58,7 @@ When describing or pointing out a node inside your example with a text Backdrop,
 
 # 2. Style
 #### 2.1 General style
-Never forget that you're writing directly to a **person**. If it helps, pretend you're writing an email to a coworker who's new to Gaffer.
+Never forget that you're directly writing to a **person**. If it helps, pretend you're writing an email to a coworker who's new to Gaffer.
 
 When illustrating an idea or concept, try to provide one salient but simple and generic example that hits at the core of your point. Your example shouldn't be more complicated than the idea you're trying to convey. Examples that are overly esoteric, or assume too much prior knowledge risk distracting the user. If your example isn't immediately recognizable to the majority of the users, it is useless.
 
@@ -294,10 +290,10 @@ Use the following menu names:
 | ![Named context menus](.github/wiki-images/named-context-menus.png) |the Expansion menu<br>the Selection Mask menu<br>the Drawing menu<br>etc |
 
 # 12. Actions and gestures
-#### 12.1
+#### 12.1 Action verbs in instructions
 Use the following action-phrasing correspondence when instructing the user to perform an action in the interface. Never use the word "set" to describe an action.
 
-| Action | Correct phrasing |
+| Action | Verbs and phrasing |
 | ------ | ---------------- |
 | left-clicking | click [button name or image] |
 | right- and middle-clicking | right-click the node |
@@ -305,7 +301,8 @@ Use the following action-phrasing correspondence when instructing the user to pe
 | | middle-click and drag the node onto the Viewer |
 | clicking with a modifier key | SHIFT-click the other node |
 | choosing an item from a drop-down list | select Color from the list |
-| choosing a menu item | Go File > Settings. |
+| choosing a menu bar item | Go File > Settings. |
+| choosing a context menu item | select Scene > Hierarchy > Group |
 | inputting text | type \`user:custom\` into the plug |
 | hovering the cursor | hover the cursor over the Graph Editor |
 | keystroke | hit ENTER |
