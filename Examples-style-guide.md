@@ -1,4 +1,4 @@
-This style guide describes how to style and format the text and images in a Gaffer example.
+This guide describes how to style and format the text and images in a Gaffer example.
 
 1. [Backdrops](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#1-backdrops)
 2. [Style](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#2-style)
@@ -9,9 +9,9 @@ This style guide describes how to style and format the text and images in a Gaff
 7. [Nodes](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#7-nodes)
 8. [Plugs](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#8-plugs)
 9. [Data](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#9-data)
-10. [API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#10-api)
-11. [Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-interface)
-12. [Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#13-actions-and-gestures)
+10. [Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-interface)
+11. [Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#13-actions-and-gestures)
+12. [API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#10-api)
 13. [Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#14-other-formatting)
 
 # 1. Backdrops
@@ -237,26 +237,8 @@ Enclose set and channel names in double quotation marks.
 | ------- | --------- |
 | the "REN" set | the \`REN\` set |
 
-# 10. API
-#### 10.1 Referring to code snippets
-Format references to modules, API code, and Python Editor code snippets as inline code. This includes API node names, plug names, methods, types, and data values.
-
-| Examples |
-| -------- |
-| the `imath` module |
-| To return the value of the Radius plug, use the \`getValue()\` method. |
-| the plug can be accessed at \`root["Sphere"]["radius"]\` |
-
-#### 10.2 Referring to code blocks
-Format entire lines of code as code blocks.
-
-| Examples |
-| -------- |
-| \`\`\`<br>root["Sphere"]["radius"].getValue()<br>\`\`\` |
-| \`\`\`<br>import imath<br>root["Sphere"]["transform"]["translate"].setValue( imath.V3f( 0, 1, 0 ) )<br>\`\`\` |
-
-# 11. Interface
-#### 11.1 Referring to editors
+# 10. Interface
+#### 10.1 Referring to editors
 Refer to the editors exactly as they appear in the interface.
 
 | Correct | Incorrect |
@@ -273,14 +255,14 @@ When referring to an editor in general, use the definite article ("the"). When c
 | Open a new Viewer. |
 | Open two more Viewers. |
 
-#### 11.2 Referring to context menus
+#### 10.2 Referring to context menus
 When instructing the user to select a top-level entry in an unnamed or context-specific menu, use the form "[Action/gesture] the [widget], then select [entry] from the context menu."
 
 | Examples |
 | -------- |
 | Right-click the node, then select Set Color from the context menu. |
 
-#### 11.3 Context menu names
+#### 10.3 Context menu names
 Use the following menu names:
 
 | Menu | Name |
@@ -289,8 +271,8 @@ Use the following menu names:
 | ![Node context menu](.github/wiki-images/node-context-menu.png) | the node context menu |
 | ![Named context menus](.github/wiki-images/named-context-menus.png) |the Expansion menu<br>the Selection Mask menu<br>the Drawing menu<br>etc |
 
-# 12. Actions and gestures
-#### 12.1 Action verbs in instructions
+# 11. Actions and gestures
+#### 11.1 Action verbs in instructions
 Use the following action-phrasing correspondence when instructing the user to perform an action in the interface. Never use the word "set" to describe an action.
 
 | Action | Verbs and phrasing |
@@ -306,6 +288,24 @@ Use the following action-phrasing correspondence when instructing the user to pe
 | inputting text | type \`user:custom\` into the plug |
 | hovering the cursor | hover the cursor over the Graph Editor |
 | keystroke | hit ENTER |
+
+# 12. API
+#### 12.1 Referring to code snippets
+Format references to modules, API code, and Python Editor code snippets as inline code. This includes API node names, plug names, methods, types, and data values.
+
+| Examples |
+| -------- |
+| the `imath` module |
+| To return the value of the Radius plug, use the \`getValue()\` method. |
+| the plug can be accessed at \`root["Sphere"]["radius"]\` |
+
+#### 12.2 Referring to code blocks
+Format entire lines of code as code blocks.
+
+| Examples |
+| -------- |
+| \`\`\`<br>root["Sphere"]["radius"].getValue()<br>\`\`\` |
+| \`\`\`<br>import imath<br>root["Sphere"]["transform"]["translate"].setValue( imath.V3f( 0, 1, 0 ) )<br>\`\`\` |
 
 # 13. Other formatting
 #### 13.1 Referring to keyboard keys
