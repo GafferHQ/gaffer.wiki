@@ -238,7 +238,7 @@ Enclose set and channel names in double quotation marks.
 | the "REN" set | the \`REN\` set |
 
 # 10. API
-#### 10.1
+#### 10.1 Referring to code snippets
 Format references to modules, API code, and Python Editor code snippets as inline code. This includes API node names, plug names, methods, types, and data values.
 
 | Examples |
@@ -247,12 +247,12 @@ Format references to modules, API code, and Python Editor code snippets as inlin
 | To return the value of the Radius plug, use the \`getValue()\` method. |
 | the plug can be accessed at \`root["Sphere"]["radius"]\` |
 
-#### 10.2
+#### 10.2 Referring to code blocks
 Format entire lines of code as code blocks.
 
 | Examples |
 | -------- |
-| \`\`\`<br>root["Sphere"]["radius"].getValue()\`\`\` |
+| \`\`\`<br>root["Sphere"]["radius"].getValue()<br>\`\`\` |
 | \`\`\`<br>import imath<br>root["Sphere"]["transform"]["translate"].setValue( imath.V3f( 0, 1, 0 ) )<br>\`\`\` |
 
 # 11. Interface
