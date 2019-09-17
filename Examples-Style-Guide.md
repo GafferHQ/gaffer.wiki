@@ -15,7 +15,7 @@ This guide describes how to style and format the text and images in a Gaffer exa
 13. [Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#14-other-formatting)
 
 # 1. Backdrops
-![An example's titular Backdrop](.github/wiki-images/titular-backdrop.png)
+![An example's titular Backdrop](images/examples-style-guide/titular-backdrop.png)
 
 #### 1.1 Backdrop title text
 A Backdrop title should be clear and short. Regular Backdrop titles should be in [sentence case](https://en.wikipedia.org/wiki/Letter_case#Sentence_case), while the titular Backdrop should be in [title case](https://en.wikipedia.org/wiki/Letter_case#Title_case). A Backdrop's title shouldn't be wider than the Backdrop itself. If you need the extra space, create a second, wider Backdrop with no text but the same color, and place it behind the first.
@@ -54,7 +54,7 @@ All examples must have a titular Backdrop, with a [properly-formatted title](htt
 #### 1.5 Correlating nodes with Backdrops
 When describing or pointing out a node inside your example with a text Backdrop, encompass the Backdrop and the node by placing a second Backdrop with the same color, and resize it to cover both the node Backdrop and the node. For example:
 
-![Backdrop with node](.github/wiki-images/backdrop-with-node.png)
+![Backdrop with node](images/examples-style-guide/backdrop-with-node.png)
 
 # 2. Style
 #### 2.1 General style
@@ -267,9 +267,9 @@ Use the following menu names:
 
 | Menu | Name |
 | ---- | ---- |
-| ![Node menu](.github/wiki-images/node-menu.png) | the node menu |
-| ![Node context menu](.github/wiki-images/node-context-menu.png) | the node context menu |
-| ![Named context menus](.github/wiki-images/named-context-menus.png) |the Expansion menu<br>the Selection Mask menu<br>the Drawing menu<br>etc |
+| ![Node menu](images/examples-style-guide/node-menu.png) | the node menu |
+| ![Node context menu](images/examples-style-guide/node-context-menu.png) | the node context menu |
+| ![Named context menus](images/examples-style-guide/named-context-menus.png) |the Expansion menu<br>the Selection Mask menu<br>the Drawing menu<br>etc |
 
 # 11. Actions and gestures
 #### 11.1 Action verbs in instructions
