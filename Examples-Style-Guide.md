@@ -295,7 +295,7 @@ Format references to modules, API code, and Python Editor code snippets as inlin
 
 | Examples |
 | -------- |
-| the `imath` module |
+| the \`imath\` module |
 | To return the value of the Radius plug, use the \`getValue()\` method. |
 | the plug can be accessed at \`root["Sphere"]["radius"]\` |
 
