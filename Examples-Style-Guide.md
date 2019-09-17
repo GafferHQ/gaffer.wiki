@@ -215,7 +215,8 @@ Format string and number values as inline code.
 Format multi-line strings code blocks.
 
 | Correct | Incorrect |
-| \`\`\`<br>There are more things in heaven and earth, Horatio,<br>Than are dreamt of in your philosophy. \`\`\` | "There are more things in heaven and earth, Horatio,<br>Than are dreamt of in your philosophy." |
+| ------- | --------- |
+| \`\`\`<br>There are more things in heaven and earth, Horatio,<br>Than are dreamt of in your philosophy.<br>\`\`\` | "There are more things in heaven and earth, Horatio,<br>Than are dreamt of in your philosophy." |
 
 #### 9.3 Scene and file paths
 Format scene and file paths shorter than a line width as inline code. Include the forward slash (/) in full paths. Format scene and file paths longer than the line width as code blocks.
