@@ -88,7 +88,7 @@ Don't mark acronyms, initialisms, abbreviations, and contractions with periods.
 | comp work | comp. work |
 
 #### 4.2 Ellipsis
-Only use ellipsis (...) when referring to wildcards in a path or set expression, or to indicate that you are omitting parts of code. Don't use them for affect or to hedge your words.
+Only use ellipsis (...) when referring to wildcards in a path or set expression, or to indicate that you are omitting parts of code. Don't use them for effect or to hedge your words.
 
 | Correct | Incorrect |
 | ------- | --------- |
