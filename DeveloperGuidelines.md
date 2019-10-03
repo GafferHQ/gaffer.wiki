@@ -9,7 +9,7 @@ Work in progress notes for developers.
 
 ### ArrayPlugs vs individual inputs
 
-Both SceneProcessor and ImageProcessor nodes can be constructed with either a single `in` plug, or an array of `in[0]`], `in[1]` etc.
+Both SceneProcessor and ImageProcessor nodes can be constructed with either a single `in` plug, or an array of `in[0]`, `in[1]` etc.
 
 - Use ArrayPlugs where multiple inputs are required, and they all serve a similar purpose. Examples : Merge, Mix, Group.
 - Avoid arrays when individual inputs serve different purposes. In this case, add additional children with a descriptive name. Examples : the `child` plug of a `Parent` node, the `instances` plug of an `Instancer` node.
