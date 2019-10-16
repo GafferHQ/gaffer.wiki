@@ -150,6 +150,7 @@ The exceptions to this are words integral to VFX that conventionally (or predomi
 | ---------------------------- |
 | color |
 | Color3f |
+| center |
 
 > **Note:** The above table is subject to change.
 
