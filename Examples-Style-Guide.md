@@ -9,10 +9,10 @@ This guide describes how to style and format the text and images in a Gaffer exa
 7. [Nodes](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#7-nodes)
 8. [Plugs](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#8-plugs)
 9. [Data](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#9-data)
-10. [Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-interface)
-11. [Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#13-actions-and-gestures)
-12. [API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#10-api)
-13. [Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#14-other-formatting)
+10. [Interface](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#10-interface)
+11. [Actions and gestures](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#11-actions-and-gestures)
+12. [API](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#12-api)
+13. [Other formatting](https://github.com/gafferhq/gaffer/wiki/Examples-style-guide#13-other-formatting)
 
 # 1. Backdrops
 ![An example's titular Backdrop](images/examples-style-guide/titular-backdrop.png)
