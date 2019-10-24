@@ -17,4 +17,4 @@ Both SceneProcessor and ImageProcessor nodes can be constructed with either a si
 ### Ordering of ComputeNode methods
 
 - Declare methods in this order : `affects()`, `hash()` and then `compute()`. This matches the order they will be called in during operation.
-- In cpp files, place the corresponding compute*() method immediately underneath the appropriate hash*() method. This makes it easier to verify that the hash has the appropriate content for the compute.
+- In cpp files, place the corresponding `compute*()` method immediately underneath the appropriate `hash*()` method. This makes it easier to verify that the hash has the appropriate content for the compute.
