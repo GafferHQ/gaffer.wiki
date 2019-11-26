@@ -2,9 +2,8 @@ Welcome to the Gaffer wiki. On this site you will find information for those int
 
 ***
 ### Developer intro
-* [HelloWorld coding example](wiki/HelloWorld-coding-example)
-* [Application coding example](wiki/Application-coding-example)
 * [Developer guidelines](wiki/DeveloperGuidelines)
+* [Commit message format](wiki/CommitMessageFormat)
 
 ### Developer misc
 * [Profiling with Google PerfTools](wiki/Profiling-with-Google-PerfTools)
