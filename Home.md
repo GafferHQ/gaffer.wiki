@@ -1,4 +1,4 @@
-Welcome to the Gaffer wiki. On this site you will find information for those interested in contributing to the Gaffer project or in developing apps with the Gaffer framework.
+Welcome to the Gaffer Developer Wiki. On this site you will find information for those interested in contributing code to the Gaffer project.
 
 ***
 ### Developer intro
