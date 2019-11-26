@@ -4,7 +4,7 @@ Welcome to the Developer Wiki. On this site you will find information for those 
 ### Guidelines
 * [Node design](wiki/Node-Design-Guidelines)
 * [Commit message format](wiki/Commit-Message-Format)
-* [Examples style guide](wiki/Command-history-and-completion-for-CLI)
+* [Examples style guide](wiki/Examples-Style-Guide)
 
 ### Miscellaneous
 * [Profiling with Google PerfTools](wiki/Profiling-with-Google-PerfTools)
