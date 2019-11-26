@@ -2,8 +2,8 @@ Welcome to the Gaffer wiki. On this site you will find information for those int
 
 ***
 ### Developer intro
-* [Developer guidelines](wiki/DeveloperGuidelines)
-* [Commit message format](wiki/CommitMessageFormat)
+* [Developer guidelines](wiki/Developer-Guidelines)
+* [Commit message format](wiki/Commit-Message-Format)
 
 ### Developer misc
 * [Profiling with Google PerfTools](wiki/Profiling-with-Google-PerfTools)
