@@ -8,9 +8,6 @@ Welcome to the Gaffer wiki. On this site you will find information for those int
 ### Developer misc
 * [Profiling with Google PerfTools](wiki/Profiling-with-Google-PerfTools)
 * [Command history and completion for CLI](wiki/Command-history-and-completion-for-CLI)
-* [Custom bookmarks](wiki/Custom-Bookmarks)
-* [Scene query API](wiki/Scene-Query-API)
-
 
 ***
 ### User notes
