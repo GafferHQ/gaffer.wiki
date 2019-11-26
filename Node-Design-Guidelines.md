@@ -1,5 +1,3 @@
-Work in progress notes for developers.
-
 ### Node Names
 
 - Where sensible, prefer "nouny" names. Example : Sphere, not CreateSphere.
