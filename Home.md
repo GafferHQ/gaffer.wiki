@@ -3,6 +3,7 @@ Welcome to the Developer Wiki. On this site you will find information for those 
 ***
 ### Guidelines
 * [Node design](wiki/Node-Design-Guidelines)
+* [Include order](wiki/Include-Order)
 * [Commit message format](wiki/Commit-Message-Format)
 * [Examples style guide](wiki/Examples-Style-Guide)
 
