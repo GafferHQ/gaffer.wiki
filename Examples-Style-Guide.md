@@ -60,7 +60,7 @@ When describing or pointing out a node inside your example with a text Backdrop,
 #### 2.1 General style
 Never forget that you're directly writing to a **person**. If it helps, pretend you're writing an email to a coworker who's new to Gaffer.
 
-When illustrating an idea or concept, try to provide one salient but simple and generic example that hits at the core of your point. Your example shouldn't be more complicated than the idea you're trying to convey. Examples that are overly esoteric, or assume too much prior knowledge risk distracting the user. If your example isn't immediately recognizable to the majority of the users, it is useless.
+When illustrating an idea or concept, try to provide one salient but simple and generic example that hits at the core of your point. Your example shouldn't be more complicated than the idea you're trying to convey. Examples that are overly esoteric, or assume too much prior knowledge risk distracting the user. If your example isn't immediately recognizable to the majority of Gaffer's users, it is useless.
 
 # 3. Grammar
 #### 2.1 Instructions
