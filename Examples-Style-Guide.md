@@ -213,7 +213,7 @@ Format string and number values as inline code.
 | Set the Radius plug to \`2.3\`. | Set the Radius plug to 2.3. |
 
 #### 9.2 Multi-line strings
-Format multi-line strings code blocks.
+Format multi-line strings as code blocks.
 
 | Correct | Incorrect |
 | ------- | --------- |
