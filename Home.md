@@ -5,6 +5,7 @@ Welcome to the Developer Wiki. On this site you will find information for those 
 * [Node design](wiki/Node-Design-Guidelines)
 * [Include order](wiki/Include-Order)
 * [Commit message format](wiki/Commit-Message-Format)
+* [Editing Changes.md](wiki/Editing-Changes.md)
 * [Examples style guide](wiki/Examples-Style-Guide)
 
 ### Miscellaneous
