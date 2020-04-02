@@ -4,7 +4,7 @@ At any one time, we are actively developing three different versions of Gaffer, 
 
 - The next major version scheduled for release is developed on the `master` branch. This branch receives new backwards-incompatible features, and other changes we consider too big or risky for a minor release.
 - The current major version is maintained on a branch named `<currentMajorVersion>_maintenance`, which is `0.56_maintenance` at the time of writing. This branch receives new backwards-compatible features and bug fixes.
-- The previous major version is also maintained on a branch named `<previousMajorVersion>_maintenance`, which is `0.55_maintenance` at the time of writing. This branch receives bug fixes only.
+- The previous major version is maintained on a branch named `<previousMajorVersion>_maintenance`, which is `0.55_maintenance` at the time of writing. This branch receives bug fixes only.
 
 All three branches are kept in a releasable state at all times. We make each pull request to the branch for the major version in which we want our code to be released.
 
