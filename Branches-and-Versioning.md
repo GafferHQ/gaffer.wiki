@@ -1,5 +1,7 @@
 ### Overview
 
+![image](https://user-images.githubusercontent.com/1133871/78267210-9ba4b780-74fe-11ea-8dc1-8125fc1f3225.png)
+
 At any one time, we are actively developing three different versions of Gaffer, each on a separate branch in the main repository :
 
 - The next major version scheduled for release is developed on the `master` branch. This branch receives new backwards-incompatible features, and other changes we consider too big or risky for a minor release.
