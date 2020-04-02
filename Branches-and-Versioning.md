@@ -24,6 +24,7 @@ git pull upstream <previousMajorVersion>_maintenance
 git checkout <currentMajorVersion>_maintenance
 git pull upstream <currentMajorVersion>_maintenance
 git merge <previousMajorVersion>_maintenance
+
 # Edit Changes.md to copy new bug fixes into current major
 # version.
 git commit Changes.md
