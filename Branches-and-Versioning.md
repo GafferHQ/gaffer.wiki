@@ -38,3 +38,7 @@ git pull upstream master
 git merge <currentMajorVersion>_maintenance
 git push upstream master
 ```
+
+If this has gone smoothly, a quick double check at https://github.com/GafferHQ/gaffer/network should reveal a branch network much like the following :
+
+![branches](https://user-images.githubusercontent.com/1133871/78375368-a32e9400-75c4-11ea-9bd1-36937cf1830d.png)
