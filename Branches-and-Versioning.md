@@ -28,7 +28,7 @@ git merge <previousMajorVersion>_maintenance
 # Edit Changes.md to copy new bug fixes into current major
 # version.
 git commit Changes.md
-git push upstream <previousMajorVersion>_maintenance
+git push upstream <currentMajorVersion>_maintenance
 
 # Merge features and patches from current major version to master
 # ---------------------------------------------------------------
