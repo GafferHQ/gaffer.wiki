@@ -13,4 +13,3 @@ The Gaffer project has dragged on for some time, but has not yet descended into 
 - Leave an empty line between the subject and the body.
 - Explain what is being changed and why, so that a fellow developer has enough information to evaluate the change.
 - Include `Fixes #100` to close any issues fixed by the commit.
-- Include any text which you want to be merged into the Changes.md file before release. This avoids the conflicts that would be caused by multiple developers making frequent edits to Changes.md itself. When composing your message, remember that Changes.md is for _users_, not developers.
