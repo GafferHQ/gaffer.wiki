@@ -24,6 +24,7 @@ See https://github.com/GafferHQ/gaffer/commit/e93ac5c3df12b873970a9087b3efdbde31
 Releases are made using the [GitHub Releases](https://github.com/gafferhq/gaffer/releases) web interface. Follow the [instructions](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release) from the GitHub documentation, noting the following :
 
 - Enter the appropriate tag name for the version you wish to release, e.g. `0.59.9.0`. Do _not_ make this tag manually beforehand, but instead let the web UI make it for you. This ensures that the release exists when the build process for the tag kicks in.
+- Make sure you choose the right branch to release from.
 - Enter "Gaffer <milestoneVersion>.<majorVersion>.<minorVersion>.<patchVersion>" in the title, substituting the appropriate version number.
 - Copy the appropriate section of [Changes.md](https://github.com/GafferHQ/gaffer/blob/master/Changes.md) into the description field.
 - Check "Create a Discussion for this Release".
