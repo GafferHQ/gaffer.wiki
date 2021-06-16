@@ -33,7 +33,7 @@ When making multiple releases, release the lowest version first, so that the lat
 
 ### 3. Building the Release ###
 
-Release builds are made automatically by the GitHub Workflow defined in [https://github.com/GafferHQ/gaffer/blob/master/.github/workflows/main.yml]. Binaries are uploaded automatically and attached to the release made in step 2. Build progress can be followed at https://github.com/GafferHQ/gaffer/actions.
+Release builds are made automatically by the GitHub Workflow defined in [main.yml](https://github.com/GafferHQ/gaffer/blob/master/.github/workflows/main.yml). Binaries are uploaded automatically and attached to the release made in step 2. Build progress can be followed at https://github.com/GafferHQ/gaffer/actions.
 
 > Note : In a pinch, builds can also be made and uploaded manually using the workflow provided by https://github.com/GafferHQ/build.
 
