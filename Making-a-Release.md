@@ -2,18 +2,41 @@ This page provides a brief sequential overview of the workflow for releasing a n
 
 ### 1. Synchronising Branches and Version Numbers ###
 
+As explained in [Branches and Versioning](Branches-and-Versioning), we develop multiple versions of Gaffer in parallel. This means that we typically release several new versions at the same time, one for each active release branch.
 
-- Merge everything forwards (need explanation of this).
-- Update version numbers in SConstruct and Changes.md.
+Before releasing, we synchronise the release branches using the procedure defined in [Branches and Versioning](Branches-and-Versioning), but before merging each branch forwards we perform these additional steps :
+
+- Update the version number in [SConstruct](https://github.com/GafferHQ/gaffer/blob/master/SConstruct).
+- Update the version number in [Changes.md](https://github.com/GafferHQ/gaffer/blob/master/Changes.md). Prior to release we use `<milestone>.<major>.x.x` to denote the unreleased version, and this is the point we convert to a true version number.
+
+See https://github.com/GafferHQ/gaffer/commit/e93ac5c3df12b873970a9087b3efdbde313e885b for an example of a typical commit performing these steps.
+
+> Note : When releasing a new major version for the first time, make a new maintenance branch for it before moving to the next step.
+> The release will be made from this new branch.
+> ```
+> git checkout -b <milestoneVersion>.<majorVersion>_maintenance master
+> git push upstream <milestoneVersion>.<majorVersion>_maintenance
+> ```
+> After doing this, bump the major version on `master`, ready for developing the next major version.
 
 ### 2. Making the Release ###
 
-- When making a new major version, make the release branch _before_ releasing.
-- When making a new major version, bump the major version on master immediately after making the release.
-- Synchronize releases between different maintenance branches. Release the highest major version last so it appears first on GitHub.
-- Make the tag for the release in the GitHub release interface. Then we are guaranteed the release will exist when CI kicks in to build and upload it.
+Releases are made using the [GitHub Releases](https://github.com/gafferhq/gaffer/releases) web interface. Follow the [instructions](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release) from the GitHub documentation, noting the following :
 
-### 3. Updating the Project Board ###
+- Enter the appropriate tag name for the version you wish to release, e.g. `0.59.9.0`. Do _not_ make this tag manually beforehand, but instead let the web UI make it for you. This ensures that the release exists when the build process for the tag kicks in.
+- Enter "Gaffer <milestoneVersion>.<majorVersion>.<minorVersion>.<patchVersion>" in the title, substituting the appropriate version number.
+- Copy the appropriate section of [Changes.md](https://github.com/GafferHQ/gaffer/blob/master/Changes.md) into the description field.
+- Check "Create a Discussion for this Release".
+
+When making multiple releases, release the lowest version first, so that the latest version takes the top position in the GitHub Releases list.
+
+### 3. Building the Release ###
+
+Release builds are made automatically by the GitHub Workflow defined in [https://github.com/GafferHQ/gaffer/blob/master/.github/workflows/main.yml]. Binaries are uploaded automatically and attached to the release made in step 2.
+
+> Note : In a pinch, builds can also be made and uploaded manually using the workflow provided by https://github.com/GafferHQ/build.
+
+### 4. Updating the Project Board ###
 
 The [Work in Progress](https://github.com/GafferHQ/gaffer/projects/4) project board tracks our current work. When a PR is merged, cards are moved to the "Pending Release" column on the right hand side. After a release, we need to archive the cards that have been included in the release.
 
