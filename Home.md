@@ -4,6 +4,7 @@ Welcome to the Developer Wiki. On this site you will find information for those 
 ### Workflow
 
 * [Branches and Versioning](Branches-and-Versioning)
+* [Making a Release](Making-a-Release)
 
 ### Guidelines
 * [Node design](wiki/Node-Design-Guidelines)
