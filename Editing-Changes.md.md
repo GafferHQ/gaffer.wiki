@@ -1,4 +1,4 @@
-[Changes.md](https://github.com/GafferHQ/gaffer/blob/master/Changes.md) stores a comprehensive log of changes for all versions of Gaffer. It is automatically included in the [documentation](http://www.gafferhq.org/documentation/ReleaseNotes/index.html) and forms the notes that accompany each [release](https://github.com/GafferHQ/gaffer/releases). The primary audience for Changes.md is the end user, be it an artist or a tools developer. It is _not_ a commit log.
+[Changes.md](https://github.com/GafferHQ/gaffer/blob/main/Changes.md) stores a comprehensive log of changes for all versions of Gaffer. It is automatically included in the [documentation](http://www.gafferhq.org/documentation/ReleaseNotes/index.html) and forms the notes that accompany each [release](https://github.com/GafferHQ/gaffer/releases). The primary audience for Changes.md is the end user, be it an artist or a tools developer. It is _not_ a commit log.
 
 Editing Guidelines
 ------------------
