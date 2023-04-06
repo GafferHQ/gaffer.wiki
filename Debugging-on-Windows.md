@@ -1,4 +1,4 @@
-Microsoft's WinDbg program offers many helpful features for debugging both release and debug builds of Gaffer. This page gives tips on using it for common tasks. It can be installed from the [Windows app store](https://apps.microsoft.com/store/detail/windbg-preview/9PGJGD53TN86.).
+Microsoft's WinDbg program offers many helpful features for debugging both release and debug builds of Gaffer. This page gives tips on using it for common tasks. It can be installed from the [Windows app store](https://apps.microsoft.com/store/detail/windbg-preview/9PGJGD53TN86).
 
 # Attaching to a Gaffer process
 If you are debugging a problem that occurs after starting Gaffer, attaching to a running Gaffer process is usually the easiest way to connect WinDbg to Gaffer. To do so :
